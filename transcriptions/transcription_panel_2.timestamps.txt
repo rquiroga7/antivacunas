@@ -1,0 +1,1284 @@
+# Timestamps absolutos del video original
+# Segmento inicia en: 2:30:13
+
+[2:30:13 - 2:30:18]  Vamos a dar la bienvenida en primer término al doctor Eduardo Ángel Llavez,
+[2:30:19 - 2:30:22]  matrícula nacional 30-101.
+[2:30:22 - 2:30:26]  Él es médico egresado de la Universidad de Buenos Aires,
+[2:30:26 - 2:30:28]  especializado en pediatría.
+[2:30:28 - 2:30:34]  En 1971 recibió el premio Aguilar Giraldes de la Facultad de Medicina
+[2:30:34 - 2:30:39]  de la UBA al mejor trabajo en pediatría por su investigación sobre alimentación
+[2:30:39 - 2:30:40]  por vía parental.
+[2:30:41 - 2:30:46]  Cuenta con el título de médico pediatra organizado y otorgado por la Sociedad
+[2:30:46 - 2:30:50]  Argentina de Pediatría y el Ministerio de Salud.
+[2:30:50 - 2:30:55]  Se desempeñó como médico de la Unidad de Enfermedades Transmisibles del Hospital
+[2:30:55 - 2:30:58]  de Niños hasta 1976.
+[2:30:58 - 2:31:03]  Reiteramos la bienvenida y el aplauso al doctor Eduardo Ángel Llavez.
+[2:31:11 - 2:31:15]  Habilitamos los micrófonos, por favor, pedimos al servicio de multimedia.
+[2:31:15 - 2:31:16]  Muchas gracias. Ahora sí.
+[2:31:16 - 2:31:18]  Ojo con el tiempo, ¿ya estoy?
+[2:31:18 - 2:31:19]  No, estamos...
+[2:31:19 - 2:31:26]  Bueno, en principio quería agradecer realmente a la diputada Marilu Kiros
+[2:31:27 - 2:31:31]  y también al presidente de la Cámara de Diputados, Martín Benem,
+[2:31:31 - 2:31:36]  por haber tenido el coraje de permitir que esta reunión se desarrollara.
+[2:31:37 - 2:31:44]  Si cuando uno pone coraje pone el corazón, pone el pensamiento y la acción
+[2:31:44 - 2:31:50]  de manera coordinada, digamos, y eso es lo que suele dar fruto.
+[2:31:50 - 2:31:58]  En principio voy a definir algunos términos porque si no me alcanza
+[2:31:58 - 2:32:06]  el tiempo para leer el trabajo, se entienda la síntesis por lo menos.
+[2:32:06 - 2:32:08]  Bueno, yatrocidio.
+[2:32:08 - 2:32:12]  Ustedes saben que la medicina forense acuñó el término yatrocidio,
+[2:32:12 - 2:32:17]  que no figura en la Real Academia Española, para referirse a la malapraxis
+[2:32:17 - 2:32:21]  y puede ser aplicado al acto de matar también intencionalmente
+[2:32:21 - 2:32:26]  con procedimientos médicos, como ha ocurrido con el uso de midazolamas morfinas
+[2:32:26 - 2:32:30]  en las personas mayores alojadas en geriátricos al comienzo
+[2:32:30 - 2:32:34]  de la denominada pandemia COVID o por el uso de respiradores
+[2:32:34 - 2:32:39]  en una patología como esta que no lo ameritaba, como quedó demostrado
+[2:32:39 - 2:32:44]  por las autopsias realizadas en Italia y Alemania y se continuaron
+[2:32:44 - 2:32:46]  haciendo a pesar de ello.
+[2:32:46 - 2:32:52]  Democidio se define como el asesinato de cualquier persona o persona
+[2:32:52 - 2:32:58]  por parte de un gobierno, incluyendo genocidio, asesinatos políticos
+[2:32:58 - 2:33:03]  y asesinatos masivos sin aclarar los medios empleados.
+[2:33:03 - 2:33:08]  Finalmente, humanicidio es un término acuñado por Michel Lacroix
+[2:33:08 - 2:33:15]  en el libro de su autoría y se refiere a la posibilidad de desaparición
+[2:33:15 - 2:33:20]  de la humanidad por variados eventos, aunque se olvidó de mencionar
+[2:33:20 - 2:33:26]  al sistema médico como un factor, como si lo hiciera Soutokayo Fuko.
+[2:33:26 - 2:33:32]  El título es Inoculos COVID, implicaciones genéticas y éticas.
+[2:33:32 - 2:33:39]  Para comprender mejor la dinámica y la realidad de la denominada pandemia
+[2:33:39 - 2:33:44]  COVID y de la denominada vacuna COVID, es necesario conocer
+[2:33:44 - 2:33:47]  los antecedentes documentados.
+[2:33:47 - 2:33:52]  El informe del doctor David Martin presentado en el Parlamento Europeo
+[2:33:52 - 2:33:56]  deja al descubierto un plan siniestro, la estudiada creación
+[2:33:56 - 2:34:00]  de una enfermedad SARS, síndrome respiratorio agudo grave,
+[2:34:00 - 2:34:06]  los intereses de Anthony Fauci por desarrollar un virus o una proteína
+[2:34:06 - 2:34:11]  con ganancia de función en el laboratorio de Wuhan por impedimentos legales
+[2:34:11 - 2:34:16]  en Estados Unidos, a lo que se debe agregar la actuación de la Organización
+[2:34:16 - 2:34:21]  Mundial de la Salud, OMS, los laboratorios farmacéuticos y los medios
+[2:34:21 - 2:34:26]  para crear y aplicar una inoculación biológica basada en la proteína
+[2:34:26 - 2:34:32]  espía o S de SPI, como un programa universal contra el coronavirus.
+[2:34:32 - 2:34:43]  En realidad se trata de una codificación de proteína SPI por ARN mensajero
+[2:34:43 - 2:34:48]  que tiene modificado el nucleótido uridina por un nucleótido sintético,
+[2:34:48 - 2:34:54]  la N1-methilpseudouridina, para hacerlo menos propenso a degradarse
+[2:34:54 - 2:35:00]  y mejorar su capacidad de productora de SPI. Este ARN mensajero está
+[2:35:00 - 2:35:06]  recubierto de nanopartículas lipídicas, polietilenglicol y 4-hidroxibutilo
+[2:35:06 - 2:35:13]  prohibidos para su uso humano. El ARN produce actividad inflamatoria
+[2:35:13 - 2:35:19]  causando toxicidad mitocondrial, incluyendo como efectos miopatía,
+[2:35:19 - 2:35:25]  acidosis láctica, pancreatitis, lipodistrofia, estiatosis hepática
+[2:35:25 - 2:35:31]  y daño nervioso, entre otros, comprobado a nivel experimental con animales.
+[2:35:31 - 2:35:37]  La proteína SPI es extremadamente patogénica por el bloqueo de la enzima AC2,
+[2:35:37 - 2:35:43]  enzima convertidora de angiotensina II, que se ubica principalmente en riñón,
+[2:35:43 - 2:35:49]  aparato cardiovascular, es decir, en corazón y el endoteliovascular y gónadas,
+[2:35:49 - 2:35:53]  por otra parte, también sabemos que favorece la trombogénesis,
+[2:35:53 - 2:36:00]  es decir, la formación de trombos, también por contener epítopos semejantes
+[2:36:00 - 2:36:04]  a proteínas vinculadas con la fertilidad, con la concepción
+[2:36:04 - 2:36:12]  y con los mecanismos antitumorales que son bloqueados por los anticuerpos anti-SPI.
+[2:36:12 - 2:36:19]  El doctor Martin da cuenta de 73 patentes emitidas entre 2008 y 2018
+[2:36:20 - 2:36:24]  que tienen los elementos supuestamente novedosos del SARS-CoV-2,
+[2:36:25 - 2:36:30]  causantes del COVID, según la OMS, específicamente en lo que se refiere
+[2:36:31 - 2:36:36]  al sitio de clivaje polibásico, el dominio de unión al receptor AC2
+[2:36:37 - 2:36:38]  con la proteína espiga.
+[2:36:38 - 2:36:42]  En public pair oficinas de marcas y patentes de Estados Unidos
+[2:36:42 - 2:36:46]  pueden consultarse estas patentes, por ejemplo, la secuencia genética
+[2:36:46 - 2:36:53]  patentada por Moderna en 2016 a nombre de Ventsel Stephanie,
+[2:36:53 - 2:36:57]  que era el CEO de la empresa, en Cambridge, Massachusetts,
+[2:36:57 - 2:37:01]  con ganancia de función a través de la enzima MSH3.
+[2:37:02 - 2:37:06]  Esta empresa originalmente fue financiada por la Agencia de Investigadores
+[2:37:06 - 2:37:14]  Avanzadas de Defensa, DARPA, como también un chip para diagnóstico de COVID-19
+[2:37:14 - 2:37:21]  de saturación de oxígeno y de frecuencia cardíaca por la familia Rothschild en 2015
+[2:37:21 - 2:37:29]  y la hizo el hermano Richard, puso el nombre.
+[2:37:29 - 2:37:34]  Lo que encontramos son más de 120 pruebas que sugieren que la declaración
+[2:37:34 - 2:37:38]  de un nuevo coronavirus era en realidad una falacia completa,
+[2:37:38 - 2:37:41]  no había ningún coronavirus nuevo.
+[2:37:41 - 2:37:46]  Y agreva, mi cita favorita de esta pandemia es la declaración hecha en 2015
+[2:37:46 - 2:37:52]  por Peter Daszak, zoologó y exdirector de Eco Health Alliance, reportado también
+[2:37:52 - 2:37:56]  en el National Academy Press en febrero de 2016.
+[2:37:56 - 2:38:00]  En este momento, tenemos que aumentar la comprensión pública de la necesidad
+[2:38:00 - 2:38:06]  de contramedidas médicas tales como una vacuna universal contra los coronavirus,
+[2:38:06 - 2:38:12]  una vía clave son los medios de comunicación y la economía seguirá
+[2:38:12 - 2:38:15]  el revuelo mediático que se cree.
+[2:38:15 - 2:38:19]  Se trató, dice Martin, de convertir intencionalmente la proteína espiga
+[2:38:19 - 2:38:24]  en un arma biológica y hacer a la gente dependiente de una vacuna universal
+[2:38:24 - 2:38:29]  contra el coronavirus. No tiene nada que ver con un patógeno que se haya liberado
+[2:38:29 - 2:38:34]  y cada uno de los estudios que se han lanzado para tratar de verificar una fuga
+[2:38:34 - 2:38:38]  de laboratorio es algo para desviar la atención.
+[2:38:38 - 2:38:43]  Se puede ver el rastro de publicaciones con relación al tema del receptor AC2
+[2:38:43 - 2:38:48]  en el mismo sitio del Instituto Nacional de Salud de Estados Unidos.
+[2:38:48 - 2:38:55]  Esta maquiavélica trama que fuera relatada a Reiner Fölmrich, abogado alemán,
+[2:38:55 - 2:39:01]  detenido injustamente por inicial de juicio a Christian Droster, desarrollador
+[2:39:01 - 2:39:05]  de la fraudulenta prueba de PCR y a los fondos de inversión,
+[2:39:05 - 2:39:10]  incluye detalles sobre solicitudes de patentes por los mismos CDC
+[2:39:10 - 2:39:14]  y diversos laboratorios anticipando lo que vendría.
+[2:39:14 - 2:39:20]  Hasta la OND, financiada en un más de 80% por la industria farmacéutica,
+[2:39:20 - 2:39:25]  en el documento Un Mundo en Riego, tras un escenario en septiembre de 2019
+[2:39:25 - 2:39:30]  sobre lo que podría pasar si hubiese una liberación accidental o intencional
+[2:39:30 - 2:39:36]  de un patógeno respiratorio, meses antes de que hubiera un supuesto patógeno respiratorio.
+[2:39:36 - 2:39:42]  Finalmente, para evidenciar lo que es un fraude criminal, el director general de Pfizer,
+[2:39:42 - 2:39:48]  Albert Israel Abram Burla, afirma que sus vacunas están basando en un virus falso.
+[2:39:48 - 2:39:53]  No hemos estudiado el virus real, sino un virus que hemos construido en el laboratorio.
+[2:39:53 - 2:39:58]  Otro aspecto que confirma lo sostenido en la publicación en la página del Banco Mundial
+[2:39:58 - 2:40:05]  de 2017 sobre las exportaciones de kits para diagnóstico de COVID-19
+[2:40:05 - 2:40:09]  en un plan contemplado para iniciarse el 2 de abril de 2020
+[2:40:09 - 2:40:16]  y finalizar el 31 de marzo de 2025, denomigado COVID-19,
+[2:40:16 - 2:40:20]  programa estratégico de preparación y respuesta.
+[2:40:20 - 2:40:23]  Doctor, con su permiso, resta un minuto de tiempo.
+[2:40:23 - 2:40:24]  ¿Cuánto?
+[2:40:24 - 2:40:25]  Un minuto.
+[2:40:25 - 2:40:26]  ¿Uno solo?
+[2:40:26 - 2:40:27]  Sí, uno solo.
+[2:40:27 - 2:40:35]  Bueno, lamentablemente quería informarles también que estos elementos inoculados
+[2:40:35 - 2:40:39]  contienen elementos de tipo nanotecnológicos y microtecnológicos
+[2:40:40 - 2:40:44]  que nosotros hemos contratado en investigación internacional,
+[2:40:45 - 2:40:48]  incluso con la aparición de códigos MAC, código de acceso a medios,
+[2:40:49 - 2:40:55]  con los que permite interactuar con los campos 5G y generar neuromodulación
+[2:40:56 - 2:41:01]  en cuanto a pensamientos, sentimientos y decisiones en los humanos.
+[2:41:01 - 2:41:03]  Voy a leer...
+[2:41:07 - 2:41:14]  Por eso yo les decía que realmente diez minutos era muy poco para poder exponer
+[2:41:14 - 2:41:16]  un tema tan complejo.
+[2:41:16 - 2:41:19]  Bueno, en síntese, voy a hablar la síntese.
+[2:41:19 - 2:41:25]  Todo lo relatado indica que estos inoculos COVID constituyen armas biológicas
+[2:41:25 - 2:41:27]  y tecnológicas.
+[2:41:27 - 2:41:30]  Eso fue reconocido por expertos como Francis Boyd,
+[2:41:30 - 2:41:34]  Francis Boyd, experto que pasó en enero de este año,
+[2:41:34 - 2:41:38]  que es el que se ocupó de la legislación referida a este tema.
+[2:41:38 - 2:41:43]  Quedando implicados dentro del Tratado Internacional sobre Armas Biológicas
+[2:41:43 - 2:41:48]  y Toxínicas, sus consecuencias sobre la vida y la salud deberían ser consideradas
+[2:41:48 - 2:41:53]  dentro de su órbita, teniendo en cuenta el hiatrocidio y democidio implícito
+[2:41:53 - 2:42:00]  que sería un manincidio al ser implementado, ya sea involuntaria o voluntariamente,
+[2:42:00 - 2:42:03]  en el sistema sanitario y todos los países del mundo,
+[2:42:03 - 2:42:08]  como consecuencia de las acciones u omisiones del sistema sanitario,
+[2:42:08 - 2:42:11]  como también de las autoridades que tomaron las decisiones,
+[2:42:11 - 2:42:15]  para lo cual se ha tenido que violar artículos constitucionales,
+[2:42:15 - 2:42:20]  incluyendo los tratados internacionales de bioéticas incorporados del Código Penal
+[2:42:20 - 2:42:25]  y del Código Civil, más reglamentaciones del Ministerio de Salud y del ANMAD,
+[2:42:25 - 2:42:30]  todo lo cual se hizo conocer a las autoridades del sistema sanitario nacional
+[2:42:30 - 2:42:35]  y de la ciudad de Buenos Aires, y que figura en nuestro libro La Salud en Cuarentena.
+[2:42:35 - 2:42:40]  Bueno, muchas gracias. Disculpe que me demoré un minuto.
+[2:42:40 - 2:42:44]  Muchas gracias, doctor Eduardo Ángel Llavez.
+[2:42:44 - 2:42:50]  Queremos destacar muy brevemente que todas las intervenciones son absolutamente respetuosas
+[2:42:50 - 2:42:56]  y en cumplimiento de los tiempos estipulados para que todos los profesionales puedan exponer.
+[2:42:56 - 2:43:01]  A ver, vamos restando estos minutitos del receso siguiente que nos queda, ¿sí?
+[2:43:01 - 2:43:04]  Así en vez de media hora lo hacemos de 20 o de 15 minutos.
+[2:43:04 - 2:43:06]  Muchas gracias, doctor.
+[2:43:06 - 2:43:12]  A continuación vamos a dar la bienvenida a la licenciada Lorena Di Blasi.
+[2:43:14 - 2:43:18]  Ella es licenciada en Biotecnología por la Universidad Nacional de Tucumán.
+[2:43:18 - 2:43:22]  Ha realizado investigaciones en nanotecnología farmacéutica,
+[2:43:22 - 2:43:30]  proteínas recombinantes de uso humano y cromatografía líquida acoplada a espectrometría de masas.
+[2:43:30 - 2:43:35]  Trabajó en la industria farmacéutica en áreas de control y aseguramiento de la calidad
+[2:43:35 - 2:43:39]  y se desempeñó como auditora de laboratorios farmacéuticos.
+[2:43:39 - 2:43:48]  Resta hacer nada más una última acotación en este sentido y es aclarar que la licenciada Lorena Di Blasi
+[2:43:48 - 2:43:56]  contará con cinco minutos más para su exposición que les son donados por la doctora Lucía Langer
+[2:43:56 - 2:43:59]  que va a exponer durante cinco minutos.
+[2:43:59 - 2:44:00]  ¿Sí?
+[2:44:00 - 2:44:04]  Adelante entonces, la licenciada Lorena Di Blasi.
+[2:44:04 - 2:44:06]  Tiempo adelante.
+[2:44:06 - 2:44:08]  Gracias.
+[2:44:08 - 2:44:10]  Buenas tardes para todos.
+[2:44:10 - 2:44:17]  Quiero agradecer a la diputada Marilu Quiroz y equipo por darnos esta oportunidad.
+[2:44:17 - 2:44:27]  Por fin poder exponer la realidad de lo que venimos viviendo en estos últimos cinco años
+[2:44:27 - 2:44:37]  y agradecer también al presidente de la Cámara de Diputados, Martín Menem.
+[2:44:37 - 2:44:44]  A cada uno de los que están acá presentes, especialmente a las personas afectadas
+[2:44:44 - 2:44:52]  por la pandemia que hoy están acá, que se tomaron el trabajo de venir a pesar de que muchos tienen problemas
+[2:44:52 - 2:44:54]  muy graves de salud.
+[2:44:54 - 2:45:01]  Bien, hoy voy a presentar dos puntos.
+[2:45:01 - 2:45:08]  Por un lado el estudio por ICP-MASA que hemos realizado junto a la doctora Marcela Zangorrin,
+[2:45:08 - 2:45:17]  junto al doctor Martín Monteverde, médico argentino, y junto al doctor David Nonis, biólogo celular y molecular.
+[2:45:17 - 2:45:30]  Y por otro lado voy a presentar por primera vez en Argentina las estadísticas sobre personas afectadas,
+[2:45:30 - 2:45:33]  dañadas por las vacunas COVID-19.
+[2:45:33 - 2:45:35]  Bien.
+[2:45:35 - 2:45:44]  Bueno, acá en esta diapositiva podemos ver, estas son todas las muestras que hemos analizado por ICP-MASA,
+[2:45:44 - 2:45:53]  esta metodología para qué sirve, para detectar elementos químicos y cuantificarlos.
+[2:45:53 - 2:45:59]  Retomo esta diapositiva que mostró la doctora Zangorrin.
+[2:45:59 - 2:46:07]  Acá lo que podemos observar dentro de todas las vacunas, porque hemos analizado todas las marcas que ingresaron a Argentina,
+[2:46:08 - 2:46:15]  podemos observar nanomicropartículas a través de microscopía electrónica.
+[2:46:16 - 2:46:25]  Acá está presente el doctor Gustavo Fano que fue del grupo de investigación que hizo el primer estudio en Argentina por microscopía electrónica.
+[2:46:26 - 2:46:34]  Gracias en la Universidad de La Plata, y que también encontraron estos mismos resultados.
+[2:46:34 - 2:46:42]  Y no solo acá, en Rumania, en España, en Inglaterra, es decir, diferentes investigadores del mundo venimos hallando lo mismo,
+[2:46:42 - 2:46:48]  nanomicropartículas compuestas principalmente por carbono y oxígeno,
+[2:46:48 - 2:46:56]  y luego por otros elementos químicos que no deberían estar porque no son parte de las fórmulas de los componentes declarados.
+[2:46:56 - 2:47:05]  Y además es muy raro que adentro haya platino, rodeo, rutenio, cadmio, cromo, paladio,
+[2:47:05 - 2:47:09]  porque están esos elementos químicos aquí adentro.
+[2:47:10 - 2:47:19]  Y a su vez nosotros venimos observando que estas partículas se ordenan, se auto-ensamblan y forman otras estructuras.
+[2:47:19 - 2:47:25]  Esto también lo venimos viendo y sobre esto también habría que profundizar con otras metodologías.
+[2:47:25 - 2:47:38]  Bien, entonces, estos son todos los elementos que hemos detectado a través de ICP-MASA,
+[2:47:38 - 2:47:48]  y miren la cantidad de elementos químicos, y claro, con esta metodología no podemos detectar carbono y oxígeno,
+[2:47:48 - 2:47:53]  que ya detectamos por CNDX.
+[2:47:53 - 2:47:59]  Y esto es importante porque como siempre digo hay que unir todos los datos, todos los resultados.
+[2:47:59 - 2:48:07]  Acá no puedo ver carbono y oxígeno, puedo ver todos estos elementos que en total, en todas las marcas,
+[2:48:07 - 2:48:15]  encontramos 55 elementos químicos y son muchos más, porque por CNDX se detectó Fluorbromo,
+[2:48:15 - 2:48:24]  Fluorbromo que por esta metodología no se pueden detectar. ¿Por qué? Porque tienen una masa atómica muy pequeña,
+[2:48:24 - 2:48:30]  lo mismo que el carbono y el oxígeno. Pero están, están.
+[2:48:30 - 2:48:36]  Y nosotros, bueno, acá tienen una distribución de las diferentes marcas,
+[2:48:36 - 2:48:46]  y veamos esto, que cuanto mayor número de análisis tenemos, mayor cantidad de elementos químicos aparecen.
+[2:48:46 - 2:48:57]  Y acá llegamos a una conclusión muy importante, después de haber realizado también el estudio con el equipo Morphology G3,
+[2:48:57 - 2:49:03]  donde pudimos cuantificar miles y miles de partícula por mililitro.
+[2:49:03 - 2:49:09]  Y acá vemos que hay partículas de diferentes tamaños con diferente composición.
+[2:49:09 - 2:49:18]  Entonces cuando nosotros tomábamos una líquota de la muestra, hacíamos la digestión con ácido nítrico
+[2:49:18 - 2:49:25]  y pasábamos la muestra por el ICP-MASA, encontrábamos una composición.
+[2:49:25 - 2:49:31]  Y el duplicado del mismo vial, sin destapar, tomando con una jeringa Hamilton,
+[2:49:31 - 2:49:39]  para que no se contamine la muestra, acá se tomaron todos los recaudos y se trabajó de manera seria
+[2:49:39 - 2:49:45]  y se tuvo que poner a punto la técnica, porque esto es como una caja negra.
+[2:49:45 - 2:49:53]  Si bien tenemos cosas teóricas que los fabricantes declararon, hay muchas de esas cosas que no están comprobadas
+[2:49:53 - 2:49:56]  y que inclusive son incompatibles con lo que estamos encontrando.
+[2:49:57 - 2:50:03]  Entonces, en el duplicado encuentro otra composición, y esto es lógico, porque la muestra es heterogénea,
+[2:50:04 - 2:50:09]  porque si tomo otras partículas de otro tamaño y que estamos viendo que tienen diferentes elementos químicos,
+[2:50:10 - 2:50:12]  por supuesto que el resultado va a ser variable.
+[2:50:13 - 2:50:20]  Entonces había resultados que eran tan dispersos los valores que no podíamos sacar un promedio.
+[2:50:20 - 2:50:31]  Bien, entonces, lo más importante acá de destacar es que no cumplen ninguna de las vacunas de ninguno de los fabricantes
+[2:50:31 - 2:50:38]  con uniformidad de contenido que deberían cumplir absolutamente todos los medicamentos
+[2:50:38 - 2:50:44]  de todas las formas farmacéuticas. Bueno, acá uniformidad de contenido no se cumple.
+[2:50:44 - 2:50:53]  Y esto es grave porque además estos viales venían multidosis, de un mismo vial se sacaban diferentes dosis.
+[2:50:53 - 2:51:05]  Y acá quiero destacar en esta diapositiva porque nosotros todo esto lo venimos presentando ante el INAMB y el Ministerio de Salud,
+[2:51:05 - 2:51:14]  tenemos denuncias realizadas, venimos elevando ante la autoridad sanitaria todo esto,
+[2:51:14 - 2:51:21]  pidiendo que se saquen los lotes analizados del mercado como debería ser, y no están haciendo nada.
+[2:51:21 - 2:51:29]  Inclusive analizamos la vacuna de Cudenga contra el dengue, de la gripe, suero fisiológicos, anestesias dentales,
+[2:51:29 - 2:51:35]  encontrando óxido de grafeno en absolutamente todos los viales tomados al azar,
+[2:51:35 - 2:51:44]  compramos en una farmacia, fuimos con un escribano, bien, en todos estamos hallando lo mismo, material florescente,
+[2:51:44 - 2:51:50]  cuando ningún componente florescente, yo no debería ver florescencia, esto es algo obvio y lógico.
+[2:51:50 - 2:51:56]  Y sin embargo, ¿qué nos contesta el INAMB? Esta es una de las respuestas que da siempre,
+[2:51:56 - 2:52:04]  nos contestan con ese manual que puse ahí la cita para que todos vean, que es un manual de la OMS barra OPS,
+[2:52:04 - 2:52:14]  y ¿qué nos dicen ellos? Si bien ellos no son, no pertenecen a nuestra nación, no pertenecen a nuestra patria,
+[2:52:14 - 2:52:20]  son un organismo supranacional mantenido por las mismas empresas farmacéuticas,
+[2:52:20 - 2:52:29]  quiero destacar dos frases, en la primera ellos dicen que es muy difícil realizar el control de calidad sobre vacunas
+[2:52:29 - 2:52:36]  en el producto terminado que es el que sale al mercado, ¿y por qué es difícil? ¿Cuál es el impedimento?
+[2:52:36 - 2:52:45]  Bueno, esto es lo que marca ese manual. Y en la segunda frase ellos dicen que como nosotros,
+[2:52:45 - 2:52:52]  en los países subdesarrollados del tercer mundo que dependemos de la OPS, la OPS depende de la OMS a su vez,
+[2:52:52 - 2:53:03]  no tenemos la capacidad de análisis, de poder analizar, tenemos que confiar en ellos que son los que realizaron los controles
+[2:53:03 - 2:53:12]  sobre los productos, teóricamente porque no tenemos pruebas, que elaboran estas empresas farmacéuticas
+[2:53:12 - 2:53:22]  y entonces bueno, se ve que es una cuestión de fe, o sea hay que tener fe en que la OMS audita, inspecciona, controla
+[2:53:22 - 2:53:29]  y que por el solo hecho de que lo hacen ellos, nosotros tenemos que confiar en eso. Esta es la respuesta del INAMI a NMAT.
+[2:53:29 - 2:53:41]  Es realmente grave. Bien, en esta segunda parte lo que voy a mostrar es el trabajo que venimos realizando
+[2:53:41 - 2:53:50]  en equipo, como comunidad organizada, que nos venimos organizando y trabajando en todos estos años,
+[2:53:50 - 2:54:01]  y quiero destacar en el punto uno a todos los ciudadanos afectados que son miles en Argentina,
+[2:54:01 - 2:54:10]  y esto hay que decirlo, son miles, solo que hay muy pocos valientes que al darse cuenta dijeron, voy a hacer la denuncia.
+[2:54:10 - 2:54:14]  Valientes y que se tomaron el trabajo, porque esto también es un trabajo realmente.
+[2:54:15 - 2:54:22]  Destacar al equipo de abogados que venimos trabajando, el doctor Iannolfi, el doctor Roca, el doctor Seufer,
+[2:54:23 - 2:54:27]  bueno, no me quiero olvidar de nadie, pero venimos trabajando, la doctora Astrid Basso.
+[2:54:28 - 2:54:37]  El equipo médico que se agradece porque se tomaron el trabajo de entrevistar a cada paciente
+[2:54:37 - 2:54:45]  y elevar los ESAVIs al sistema de farmacovigilancia argentina, entonces el Ministerio de Salud no puede decir
+[2:54:45 - 2:54:52]  que no hay personas dañadas. Acá Pablo Shetlin está dando teóricamente una charla arriba
+[2:54:52 - 2:54:59]  diciendo que lo que nosotros estamos trayendo acá es una fantasía, es mentira, somos antibacuna.
+[2:54:59 - 2:55:09]  No señor, estos ESAVIs están registrados y esto debería estar mostrando después de esta fecha, después de hoy,
+[2:55:09 - 2:55:22]  el Ministerio de Salud debería mostrarnos ellos el estudio de análisis estadístico, que yo lo voy a mostrar,
+[2:55:22 - 2:55:29]  que es el trabajo que venimos haciendo nosotros registrando en una base de datos, pero no es nuestra tarea,
+[2:55:29 - 2:55:34]  es una obligación, yo no tengo por qué hacer esto, nosotros estamos invirtiendo nuestro tiempo,
+[2:55:34 - 2:55:40]  nuestros recursos con los pocos recursos que tenemos en hacer este trabajo.
+[2:55:40 - 2:55:49]  Gracias al equipo médico, gracias a los colaboradores ciudadanos comprometidos
+[2:55:49 - 2:55:56]  como Gloria Brown, enfermera y otros tantos que vienen cargando en esa base de datos
+[2:55:56 - 2:56:04]  a todos los pacientes registrando el número de lote, la marca de la vacuna que le inocularon
+[2:56:04 - 2:56:09]  o de las diferentes dosis que les inocularon a las personas.
+[2:56:09 - 2:56:20]  Y finalmente agradecer a Cecilia y a Daniel que son los que tomaron todos los datos de esa base de datos
+[2:56:20 - 2:56:26]  porque nosotros vamos registrando nombre y apellido, DNI, teléfono, entrevistando a la gente,
+[2:56:26 - 2:56:36]  dando apoyo emocional, porque esto es muy duro, hay gente que era totalmente sana y que hoy sufrió una amputación,
+[2:56:36 - 2:56:47]  un cáncer, de la nada, o sea no de la nada, después de la vacuna, pero que no tenían ninguna enfermedad de base
+[2:56:47 - 2:56:55]  y mucha gente que tenía enfermedades de base se le incrementaron o les aparecieron otras patologías.
+[2:56:55 - 2:57:07]  Entonces nosotros venimos realizando ese registro y nos tomamos el trabajo de clasificar todas las enfermedades
+[2:57:07 - 2:57:17]  que venimos encontrando en todos los pacientes, trabajamos sobre 193 casos que ustedes dirán,
+[2:57:17 - 2:57:25]  pero eso no es nada. Bueno, esto fue un trabajo con mucho esfuerzo que se hizo para poder ver estadísticamente
+[2:57:25 - 2:57:38]  cuáles son los lotes más tóxicos, por ejemplo, y es bastante, porque si bien ya tenemos entre los abogados que están acá
+[2:57:38 - 2:57:44]  ya hay más de mil reclamos administrativos en Argentina y sin embargo no se mueve nada,
+[2:57:44 - 2:57:52]  sin embargo la justicia no nos otorga las cuestiones que estamos pidiendo como el simple certificado de análisis
+[2:57:52 - 2:57:59]  de los lotes no lo están otorgando y no entendemos por qué está este cerramiento.
+[2:57:59 - 2:58:15]  Bien, este análisis entonces se basó en la marca, el lote que recibió cada persona y los daños.
+[2:58:15 - 2:58:22]  Disculpas, licenciada, disculpas. Le resta un minuto de su tiempo con la incorporación de los cinco minutos extra de su colega.
+[2:58:22 - 2:58:23]  ¿Solo un minuto tengo?
+[2:58:23 - 2:58:24]  Sí.
+[2:58:24 - 2:58:33]  Bueno, lamentablemente, bueno, y vamos a mostrar, este estudio se ha basado en daños severos y daños no severos.
+[2:58:33 - 2:58:43]  Los daños severos hablamos de muertes, amputaciones, trombosis, los daños no severos podemos encontrar fibromialgia,
+[2:58:43 - 2:58:51]  fiebre, diarrea y también hay otros daños que acá no se consideraron como pérdida de la visión, pérdida del olfato.
+[2:58:51 - 2:58:57]  Bueno, lo que les iba a mostrar, pero bueno, ya vamos a publicar este trabajo también,
+[2:58:57 - 2:59:06]  es que la marca con más casos, es decir, con más reportes es AstraZeneca como número uno.
+[2:59:06 - 2:59:16]  Bueno, ahí va a mostrar los diferentes lotes, los lotes más tóxicos donde se reportaron mayor número de casos.
+[2:59:16 - 2:59:18]  Ahí está la otra marca.
+[2:59:19 - 2:59:28]  Todo esto realmente es importante porque no se mostró nunca en Argentina, no hay ningún estudio estadístico sobre esto.
+[2:59:29 - 2:59:35]  Y si podés acercarte, José Daniel Fabián, y me dar un minuto más porque es importante.
+[2:59:36 - 2:59:40]  Bueno, no tengo tiempo de explicar, lamentablemente.
+[2:59:40 - 2:59:47]  Bueno, a ver, José Daniel Fabián es un afectado por AstraZeneca, por favor acá, si te podés retirar la remera.
+[2:59:47 - 2:59:56]  Y acá quiero mostrar uno de los efectos que causa estas vacunas, ¿sí?
+[2:59:56 - 3:00:03]  Y esto no es grasa en la vida, es que es un efecto que se hace en la vida,
+[3:00:03 - 3:00:09]  es un efecto, uno de los efectos que causa estas vacunas, ¿sí?
+[3:00:09 - 3:00:13]  Y esto no es grasa en la piel, señoras y señores.
+[3:00:19 - 3:00:25]  Si pueden ir al centro del escenario, por favor, así pueden todos divisar mejor. Gracias.
+[3:00:25 - 3:00:27]  Por acá.
+[3:00:28 - 3:00:32]  Esto le provocó la vacuna, a él no le sucedía esto.
+[3:00:32 - 3:00:36]  Y esto de esto no se habla, estos se ríen a veces.
+[3:00:36 - 3:00:41]  Y yo quisiera saber qué dicen acá los médicos del Ministerio de Salud.
+[3:00:43 - 3:00:49]  Nosotros le llamamos magnetización, pero no sabemos si realmente es una magnetización.
+[3:00:49 - 3:00:54]  Él es jardinero, a él no le pasaba esto.
+[3:00:55 - 3:01:00]  Dos dosis de AstraZeneca, dos lotes diferentes que bueno, lo iba a mostrar pero...
+[3:01:00 - 3:01:02]  Y trajiste el otro.
+[3:01:04 - 3:01:12]  Bueno, esto que nos expliquen qué es, esto se debe a los materiales que estamos encontrando adentro.
+[3:01:25 - 3:01:31]  Preguntan desde el auditorio si alguna vez fumigó los jardines donde trabaja.
+[3:01:31 - 3:01:33]  Dice que no.
+[3:01:39 - 3:01:43]  Se me va todo el cerebro, se me hace así.
+[3:01:45 - 3:01:47]  Bueno, disculpe.
+[3:01:47 - 3:01:50]  Entonces, gracias.
+[3:01:50 - 3:01:53]  Bueno, muchísimas gracias por su testimonio.
+[3:01:53 - 3:01:56]  Gracias por mostrarnos.
+[3:01:57 - 3:02:00]  José ahora tiene que vivir así de por vida.
+[3:02:00 - 3:02:03]  ¿Qué hacemos, gente? ¿Qué hacemos?
+[3:02:03 - 3:02:09]  Y no es el único, tenemos un montón de registros de personas magnetizadas en Argentina.
+[3:02:09 - 3:02:11]  Y muchos daños.
+[3:02:11 - 3:02:15]  Y hay muchos daños a nivel neurológico.
+[3:02:15 - 3:02:19]  Acá como decía el doctor Gator de la inflamación, es así, es lo que estamos viendo.
+[3:02:19 - 3:02:23]  Por eso me interesaba mostrar estos datos para ver la correlación.
+[3:02:23 - 3:02:31]  Hay problemas cardiológicos, sí, pero hay alguien que tiene trombosis y a la vez tiene depresión, tiene pánico.
+[3:02:31 - 3:02:37]  Acá están afectando al sistema neurológico y los datos son contundentes.
+[3:02:37 - 3:02:41]  Entonces esto hay que mostrarlo y hay que hablar de esto.
+[3:02:41 - 3:02:46]  No me pueden venir a decir a esta altura que no hay daños en la salud pos vacuna COVID.
+[3:02:46 - 3:02:48]  Gracias a todos.
+[3:02:48 - 3:02:53]  La más famosa y más amable fue la exposición de la licenciada Lorena Diplasi.
+[3:02:58 - 3:03:03]  Reiteramos, estamos viviendo esta primera edición del Foro Científico sobre vacunación
+[3:03:03 - 3:03:09]  denominado que contienen realmente las vacunas del COVID-19 organizado por la diputada nacional
+[3:03:09 - 3:03:11]  María Inés Marilú Quirós.
+[3:03:11 - 3:03:17]  Agradecemos muy especialmente al señor Presidente de la Honorable Cámara de Diputados de la Nación
+[3:03:17 - 3:03:22]  y al señor Presidente Jiménez por haber apoyado, acompañado, autorizado esta actividad
+[3:03:22 - 3:03:25]  en las instalaciones del anexo de diputados.
+[3:03:25 - 3:03:30]  También muchísimas gracias a los medios de comunicación, a toda la comunidad científica,
+[3:03:30 - 3:03:35]  a los profesionales de las distintas áreas presentes aquí en este foro y también a quienes están
+[3:03:35 - 3:03:41]  siguiendo la transmisión oficial a través del canal de YouTube y redes sociales oficiales
+[3:03:41 - 3:03:45]  de la Honorable Cámara de Diputados de la Nación.
+[3:03:45 - 3:03:47]  Gracias, señor Presidente.
+[3:03:47 - 3:03:52]  Ahora sí de lleno en el panel número 2, ya muy adentrados, vamos a reiterarles que las preguntas,
+[3:03:52 - 3:03:57]  las consultas y los aportes se realizan al final del panel y tomen nota, por favor,
+[3:03:57 - 3:04:02]  voy a darles otro número de teléfono para las preguntas.
+[3:04:02 - 3:04:06]  11-7171-1111.
+[3:04:06 - 3:04:12]  Lo reitero, 11-7171-1111.
+[3:04:13 - 3:04:17]  Es el número de teléfono habilitado para recibir las preguntas que se van a plantear
+[3:04:18 - 3:04:26]  al final del panel 11-7171-1111.
+[3:04:27 - 3:04:31]  Nos vamos ahora sí con la ponencia de otro de los miembros de nuestro panel número 2,
+[3:04:32 - 3:04:38]  se trata del abogado Pablo Sebastián Roca, él es abogado egresado de la Universidad Nacional
+[3:04:38 - 3:04:44]  de Córdoba, litiga en las provincias de Córdoba, Salta, Buenos Aires y Santa Fe,
+[3:04:44 - 3:04:50]  posee periodo docente aprobado con calificación notable en el doctorado en derecho y economía,
+[3:04:50 - 3:04:57]  régimen jurídico del mercado y del crédito de la Universidad de Cádiz, España.
+[3:04:57 - 3:05:02]  Así entonces, ya con sus materiales audiovisuales dispuestos, damos la bienvenida
+[3:05:02 - 3:05:07]  y comienza a correr el tiempo para el doctor Pablo Sebastián Roca.
+[3:05:07 - 3:05:08]  Muchas gracias.
+[3:05:08 - 3:05:10]  Bueno, ¿qué tal?
+[3:05:10 - 3:05:14]  Muchas gracias a todos por asistir, primero destacar la actitud, la valentía
+[3:05:14 - 3:05:19]  y la determinación de Mario Urquiroz para que esto sea una fiesta de la ciencia,
+[3:05:19 - 3:05:23]  libre, abierta, independiente y despojada de intereses sectarios.
+[3:05:23 - 3:05:29]  Bueno, como todos, como muchos colegas, soy un emergente, luego del 2020
+[3:05:29 - 3:05:33]  siempre ejercí la profesión en Derecho de los Vorales y Daños, lo convencional,
+[3:05:33 - 3:05:38]  lo único más cerca que tuve cerca del complejo farmacéutico o la mafia
+[3:05:38 - 3:05:44]  farmacéutica, como lo decimos muchos nosotros, es una acción de daños y perjuicios
+[3:05:44 - 3:05:49]  por una mala praxis por una droga que se llama citetrina, ya en el año 2008,
+[3:05:49 - 3:05:55]  que ocasionó la pérdida de un reñón a un paciente por un protocolo experimental
+[3:05:55 - 3:06:00]  que se hizo sin consentimiento informado, práctica que ya viene de larga data,
+[3:06:00 - 3:06:06]  sin ser informado que como todos sabemos los letrados, con la doctrina de la doctora
+[3:06:06 - 3:06:11]  Highton de Nolasco debe ser perfectamente determinado y explicitado al paciente.
+[3:06:11 - 3:06:18]  Luego de eso hemos tenido acciones contra el pase sanitario por allá en el 2021,
+[3:06:18 - 3:06:23]  contra gente que quería trabajar, que quería irse de viaje a estudio,
+[3:06:23 - 3:06:28]  gente que se quería casar, en este último no sé si hice bien en presentar
+[3:06:28 - 3:06:33]  esos amparos, pero bueno, habría que revisarlo ahora a ver qué ha sucedido.
+[3:06:33 - 3:06:37]  Hemos presentado también acciones colectivas contra el uso del barbijo
+[3:06:37 - 3:06:42]  con la doctora Lucrecia Alvarado, eso se hizo en el año 2021, no recuerdo,
+[3:06:42 - 3:06:48]  estadios repletos, llenos de gente y niños con barbijos siete horas en el colegio
+[3:06:48 - 3:06:53]  asinados. Por supuesto que nos dijeron que éramos un peligro para la salud público,
+[3:06:53 - 3:06:58]  que éramos una antibacuna con piranoico, pero a los 15 días se retiró esa resolución
+[3:06:58 - 3:07:00]  ridícula.
+[3:07:00 - 3:07:04]  Bueno, principalmente quiero visibilizar a las víctimas que algunas están aquí,
+[3:07:04 - 3:07:08]  se pueden pasar las fotografías.
+[3:07:08 - 3:07:14]  Aquí tenemos una, Graciela Muñoz, juzgado federal de Mercedes,
+[3:07:14 - 3:07:18]  está radicada de esta causa, dermatitis, eritrea, trastorno cognitivo,
+[3:07:18 - 3:07:24]  Katiuska Parade Guerra, juzgado aquí en Capital Federal, triple amputación,
+[3:07:24 - 3:07:26]  dos piernas y una mano.
+[3:07:26 - 3:07:30]  Aquí tenemos otra, Agustina Swin de Villa General Begrano,
+[3:07:30 - 3:07:33]  Provincia de Córdoba, amputación.
+[3:07:33 - 3:07:39]  Aquí tenemos otra, Correo Carabajal Federico, siendo de Villa Embarré,
+[3:07:39 - 3:07:43]  prácticamente imposibilitado de deambular.
+[3:07:43 - 3:07:49]  Flavio Ochoa, esta causa fue muy particular porque se tuvo grane con todos los medios
+[3:07:49 - 3:07:53]  de nuestro país allá en mayo del 2024.
+[3:07:53 - 3:08:01]  Emanuel Ocaña, cuya madre está aquí presente, mujer que madre del dolor
+[3:08:01 - 3:08:03]  y madre desesperada.
+[3:08:09 - 3:08:14]  Esta es la carpeta que me dejó para que pueda visibilizar el flagelo que tiene
+[3:08:14 - 3:08:15]  con su hijo.
+[3:08:15 - 3:08:19]  Ha peregrinado por todas las provincias de Argentina y por muchos países del mundo
+[3:08:19 - 3:08:20]  para intentar curarlo.
+[3:08:20 - 3:08:25]  Por eso es tan importante que de este Ateneo Científico salgan qué contiene
+[3:08:25 - 3:08:29]  las vacunas del COVID-19, porque está en juego la salud pública.
+[3:08:29 - 3:08:35]  Es sumamente importante que sepamos más de ese contenido al final
+[3:08:35 - 3:08:36]  de esta jornada.
+[3:08:36 - 3:08:41]  Bueno, esas víctimas que les estoy hablando las han llamado sifilísticas,
+[3:08:41 - 3:08:49]  compiranoicas, codiciosas, oportunistas, tremendos, pero eso son los respuestos
+[3:08:49 - 3:08:54]  de los organismos sanitarios, todo en su peregrinaje para lograr una respuesta
+[3:08:54 - 3:08:59]  y que le daran alguna solución a sus problemas de salud.
+[3:08:59 - 3:09:03]  Invoca el principio de solidaridad en las contestaciones de demanda.
+[3:09:03 - 3:09:09]  Principio de solidaridad significa que el daño que han padecido debe ser
+[3:09:09 - 3:09:14]  soportado por el bien común, tremenda respuesta, propio de un sistema
+[3:09:14 - 3:09:19]  colectivista de lo más rancio o nos remite a siglos atrás donde se hacían
+[3:09:20 - 3:09:23]  sacrificios humanos para que llueva o para que deje llover en su caso, tremendo.
+[3:09:24 - 3:09:27]  Bueno, antes de eso también me gustaría hacer una breve mención sobre el concepto
+[3:09:28 - 3:09:32]  de emergencia sanitaria, porque todo el under nivel jurídico se estructuró
+[3:09:33 - 3:09:37]  sobre una supuesta emergencia sanitaria, todos los confinamientos,
+[3:09:38 - 3:09:43]  el mandato vacunatorio, coactivo, etcétera, todos conocemos, se sustentó sobre eso.
+[3:09:44 - 3:09:48]  Tenemos en la causa de Flavio Ochoa y otras más, incorporar información pública,
+[3:09:49 - 3:09:55]  doctora de Verede, que aquí ya se ha mencionado, donde se ha dicho lo total
+[3:09:56 - 3:10:01]  inespecífico que es la técnica PCR para fundamentar un diagnóstico,
+[3:10:02 - 3:10:08]  95, 97% de falsos positivos, es como medir prácticamente la inflación
+[3:10:09 - 3:10:12]  con el lindec de Moreno, tomar ese tipo de...
+[3:10:12 - 3:10:17]  Tenemos el dictamen de Nagra Zasco, una bióloga de Canarias donde hizo
+[3:10:17 - 3:10:22]  un informe y un estudio fantástico de lo que es la técnica PCR, en ello solicitó
+[3:10:22 - 3:10:26]  por la doctora Lucrecia Alvarado, en su caso también co-collega en la causa
+[3:10:26 - 3:10:29]  de la acción colectiva contra el uso del barbijo.
+[3:10:29 - 3:10:33]  Y por supuesto también tenemos las bioestadísticas que están en todos
+[3:10:33 - 3:10:38]  esos números de causas que aquí vemos, donde todos los jueces federales tienen
+[3:10:38 - 3:10:41]  conocimientos del contenido de las vacunas, como decía Lorena, un trabajo fantástico
+[3:10:41 - 3:10:46]  que hicieron, y las bioestadísticas que también están en el libro
+[3:10:46 - 3:10:52]  Falsos Positivos del doctor Javier Ciuto, como bioestadista.
+[3:10:52 - 3:10:58]  Y por supuesto también no podemos dejar de mencionar como un elemento
+[3:10:58 - 3:11:08]  concomitante aquello que se denominó el evento 201 y también la secuencialidad
+[3:11:08 - 3:11:11]  que consideraron los hechos y las medidas que nos incorporaron.
+[3:11:11 - 3:11:16]  Bueno, toda esa estructura en la supuesta emergencia sanitaria que no existió,
+[3:11:16 - 3:11:22]  este Congreso de la Nación delegó facultades al Poder Ejecutivo para que incluyera
+[3:11:22 - 3:11:25]  cláusulas de confidencialidad e indemnidad patrimonial.
+[3:11:25 - 3:11:30]  Cláusulas de indemnidad patrimonial que abarcan no solamente al productor
+[3:11:30 - 3:11:34]  y fabricante, sino también importador, distribuidor y proveedor.
+[3:11:34 - 3:11:37]  Y esto es muy importante porque eso va en consonancia a lo que dice la ley
+[3:11:37 - 3:11:42]  de Defensa y Consumidor de 24-2040, o sea que se intentó blindar a todo
+[3:11:42 - 3:11:45]  el complejo farmacéutico sanitario.
+[3:11:45 - 3:11:50]  Esas cláusulas de indemnidad patrimonial por supuesto son absolutamente
+[3:11:50 - 3:11:54]  inconstitucionales, afecta al principio de igualdad de derecho, al principio
+[3:11:54 - 3:11:58]  de tutela efectiva, entre otras, y están intrínsecamente vinculadas
+[3:11:58 - 3:12:03]  con las cláusulas con el sistema de comisiones médicas que se intauró
+[3:12:03 - 3:12:10]  en el año 20 y 1573, comisiones médicas que pusieron a la par un organismo
+[3:12:10 - 3:12:13]  que se llama Comisión Nacional de Seguridad de las Vacunas,
+[3:12:13 - 3:12:17]  que en los reclamos administrativos que se sustancian esa Comisión Nacional
+[3:12:17 - 3:12:21]  de Seguridad de las Vacunas, que justamente no controló nada y no hizo ningún tipo
+[3:12:21 - 3:12:24]  de trabajo, era quien debía determinar si hubo daño y el nexo causal.
+[3:12:24 - 3:12:28]  Por supuesto que de una perspectiva objetiva ese organismo, a pesar de que
+[3:12:28 - 3:12:32]  la Comisión Médica, un organismo administrativo cuestionado por su falta
+[3:12:32 - 3:12:37]  de imparcialidad y garantía incolumnidad que tiene un organismo judicial,
+[3:12:37 - 3:12:44]  sumado a este organismo denominado CONACEVA, tenemos el blindaje perfecto,
+[3:12:44 - 3:12:48]  obligaron a ir a un recurso directo con absoluta limitación probatoria,
+[3:12:48 - 3:12:52]  que solamente controlan desde una perspectiva formal los dictámenes
+[3:12:52 - 3:12:55]  de Comisión Médica, si no hay dictamen jamás puede haber justicia.
+[3:12:55 - 3:13:00]  Por otro lado una indemnización tarifada, violando toda la constitución nacional
+[3:13:00 - 3:13:03]  y los derechos de los Estados internacionales que hacen a la reparación integral,
+[3:13:03 - 3:13:08]  que es con sustancia a la dignidad humana y al principio protectorio
+[3:13:08 - 3:13:11]  del ser humano.
+[3:13:11 - 3:13:16]  Otra cuestión importantísima de determinar es la responsabilidad de todo,
+[3:13:16 - 3:13:21]  tanto del Estado, del Poder Ejecutivo Nacional y de los laboratorios,
+[3:13:21 - 3:13:24]  tenemos responsabilidades objetivas, el Estado Nacional una responsabilidad
+[3:13:24 - 3:13:27]  objetiva incontrovertible, no voy a entrar en las otras por cuestión
+[3:13:27 - 3:13:32]  de limitación de tiempo, es no dañar, esa es una obligación de resultado.
+[3:13:32 - 3:13:36]  Del complejo laboratorio, del complejo farmacéutico laboratorio,
+[3:13:36 - 3:13:41]  tiene una responsabilidad objetiva claramente en cuanto son productos
+[3:13:41 - 3:13:44]  riesgosos, tiene una obligación de resultado que esos productos
+[3:13:44 - 3:13:48]  no pueden salir mal o fallados o como ellos dicen,
+[3:13:48 - 3:13:53]  riesgo de desarrollo, que vamos a hacer en esta perspectiva.
+[3:13:54 - 3:13:59]  Por lo cual en la tesis que yo adcribo, aquí el factor de atribución de culpa,
+[3:13:59 - 3:14:05]  estamos ante una cuestión de delitos dolosos o atribución de responsabilidad dolosa.
+[3:14:05 - 3:14:08]  ¿Por qué digo que estamos ante una cuestión de responsabilidad dolosa?
+[3:14:08 - 3:14:10]  Vamos a volver a la causa de confidencialidad que me estaba olvidando
+[3:14:10 - 3:14:12]  que es sumamente importante.
+[3:14:12 - 3:14:16]  La causa de confidencialidad tal como está planteada, solamente fue esgrimida
+[3:14:16 - 3:14:22]  para los contratos en sí, que dicho sea paso esos contratos están a resguardo
+[3:14:22 - 3:14:25]  de la Auditoría General de la Nación que está acá a unas cuadras
+[3:14:25 - 3:14:27]  y de este mismo Congreso.
+[3:14:27 - 3:14:31]  Sí, de este mismo Congreso está a resguardo de esos mismos contratos.
+[3:14:31 - 3:14:35]  Por eso, ya no habiendo emergencia sanitaria y los daños que estamos viendo,
+[3:14:35 - 3:14:39]  pedimos como ciudadanos que se desclasifiquen esos contratos y queremos
+[3:14:39 - 3:14:41]  saber su contenido.
+[3:14:41 - 3:14:43]  Gracias.
+[3:14:50 - 3:14:55]  Con relación a la cláusula de confidencialidad, lo que tenemos aquí es tremendo,
+[3:14:55 - 3:14:59]  de las causas judiciales hemos pedido, como lo he comentado con Lorena,
+[3:14:59 - 3:15:04]  muchísimas veces lo venimos pidiendo hace tiempo, como venimos pidiendo también
+[3:15:04 - 3:15:13]  en los análisis de viales en la causa 15.025 de Flavio Ochoa, 15.025 causa penal,
+[3:15:13 - 3:15:18]  la Corte Suprema pidió un orden de requerimiento a la Corte Suprema,
+[3:15:18 - 3:15:22]  el Juzgado Federal pidió un orden de requerimiento a la Corte Suprema
+[3:15:22 - 3:15:27]  de Justicia de la Nación para que se analicen, pero por supuesto nosotros
+[3:15:27 - 3:15:30]  nos opusimos, como lo hablamos varias veces con Lorena, con Marcela
+[3:15:30 - 3:15:34]  y con los otros que hicieron ese estudio, porque no nos da ningún tipo
+[3:15:34 - 3:15:38]  de garantía, eso debe hacerse de una manera multicéntrica con secuestros
+[3:15:38 - 3:15:43]  sorpresivos y resguardándolos debidamente.
+[3:15:43 - 3:15:48]  Bueno, en cuanto al cláusula de confidencialidad, de facto se extendió
+[3:15:48 - 3:15:53]  al contenido de los viales y ahí tenemos lo que pasó en la causa de Mar del Plata
+[3:15:53 - 3:15:59]  que estuvo el doctor Marcelo Zoifer, Miguel Janolfi, entre otros, donde la causa
+[3:15:59 - 3:16:04]  de Lorenzo dijeron o confesaron que no hacen análisis de viales,
+[3:16:05 - 3:16:07]  sino que solamente cotejo documental. Eso mismo lo dijeron la causa
+[3:16:08 - 3:16:13]  41.75 y 15.025 de Flavio Ochoa, que no hacen análisis de viales
+[3:16:14 - 3:16:19]  y solamente cotejo documental. Y lo más inquietante aún es que cuando solicitamos
+[3:16:20 - 3:16:25]  los certificados de análisis o los controles de calidad, los Dámados Coa,
+[3:16:25 - 3:16:32]  el abogado de la Procuración del Tesoro, para evitar que los pudiéramos ver,
+[3:16:32 - 3:16:37]  los incorporó a la causa por vía separada y en soporte físico.
+[3:16:37 - 3:16:41]  Digo, qué tanto ocultan, qué tanto ocultan, tenemos que desclasificar
+[3:16:41 - 3:16:45]  no solamente los contratos sino el contenido de esos viales.
+[3:16:45 - 3:16:50]  Muchísimas gracias, estamos en tiempo cumplido.
+[3:16:50 - 3:16:55]  Agradecemos al abogado Pablo Sebastián Roca por esta ponencia.
+[3:16:55 - 3:16:56]  ¿Tiene alguna consideración más?
+[3:16:57 - 3:17:00]  Sí, no solamente no incorporaron los Coa, como dicen en los certificados
+[3:17:00 - 3:17:06]  de análisis, sino que también confesaron la misma causa en una investigación
+[3:17:06 - 3:17:12]  efectuada por la Policía Federal Argentina, que no guardaron las muestras de resguardo.
+[3:17:12 - 3:17:16]  Díganme si no hay una conducta dolosa allí y como conducta dolosa,
+[3:17:16 - 3:17:21]  se cae la cláusula de indemnidad patrimonial, cae esa cláusula y nos vamos
+[3:17:21 - 3:17:25]  directamente a un delito de la humanidad y debe ser imprescriptible.
+[3:17:25 - 3:17:27]  Muchísimas gracias.
+[3:17:30 - 3:17:35]  Reiteramos el número para recibir preguntas, de entre las cuales serán
+[3:17:35 - 3:17:38]  seleccionadas, lastimosamente algunas, porque no podemos mencionar todas,
+[3:17:39 - 3:17:45]  pero al final del panel vamos a compartir las preguntas recibidas al 011-7171-1111.
+[3:17:45 - 3:17:51]  Algunas de esas preguntas manifiestan la inquietud sobre la transmisión
+[3:17:51 - 3:17:56]  de este foro. Algunos aducen que no se está transmitiendo en la página oficial
+[3:17:56 - 3:18:00]  del Congreso de la Nación. Quiero comentarles para su tranquilidad
+[3:18:00 - 3:18:04]  que la transmisión continúa de forma ininterrumpida desde el inicio
+[3:18:04 - 3:18:11]  de este foro. Lo pueden verificar en este momento en diputados.argentina,
+[3:18:11 - 3:18:15]  así lo encuentran en el canal de YouTube, es denominado este espacio,
+[3:18:15 - 3:18:18]  Honorable Cámara de Diputados de la Nación. Pero si ustedes ponen
+[3:18:18 - 3:18:24]  arroba diputados.argentina en YouTube pueden encontrar la transmisión
+[3:18:24 - 3:18:29]  en vivo que les voy a comentar, la denominación es Ateneo Científico,
+[3:18:29 - 3:18:34]  que contienen realmente las vacunas del COVID-19, pero así lo pueden buscar.
+[3:18:34 - 3:18:37]  Ateneo Científico, lastimosamente no puedo dar uso de la palabra señora
+[3:18:37 - 3:18:41]  porque está previsto al final del panel compartir las preguntas.
+[3:18:49 - 3:18:54]  Bien, es un link oculto, sí, hay muchas actividades en simultáneo en este momento,
+[3:18:54 - 3:18:59]  pero yo lo estoy viendo y también está disponible en las redes sociales
+[3:18:59 - 3:19:03]  de la Diputada Nacional Mariluquiros para todos aquellos que quieran acceder
+[3:19:04 - 3:19:10]  y compartir el link. Queda grabado, queda grabado todo el foro,
+[3:19:10 - 3:19:13]  todas las horas que están siendo transmitidas, además hay canales
+[3:19:13 - 3:19:16]  de televisión también que se están sumando a la transmisión.
+[3:19:17 - 3:19:20]  Bueno, vamos a continuar entonces con este panel número dos,
+[3:19:20 - 3:19:26]  en este caso llega el momento de dar uso de la palabra a quien es médico
+[3:19:26 - 3:19:31]  epidemiólogo, egresado del Instituto Juan Lazarte de la Facultad de Medicina
+[3:19:31 - 3:19:35]  de Rosario, fue docente universitario, asesor en la Comisión de Salud Pública
+[3:19:35 - 3:19:39]  de la Cámara de Diputados de la Nación y epidemiólogo de la Municipalidad
+[3:19:40 - 3:19:46]  de Rosario, es coautor de La Salud en Cuarentena en Búsqueda de la Verdad
+[3:19:46 - 3:19:52]  y del Tahuantinsuyo al mar de Anzenusa, además de fundador de la organización
+[3:19:52 - 3:19:59]  Epidemiólogos Argentinos. Damos la bienvenida al doctor Ramiro Alberto Salazar
+[3:19:59 - 3:20:01]  Cisneros.
+[3:20:03 - 3:20:05]  Diez minutos de exposición en curso.
+[3:20:06 - 3:20:15]  Buenas tardes, muchas gracias por la invitación y quiero, digamos que entre
+[3:20:15 - 3:20:22]  todos rindamos un homenaje a todos los que están presentes aquí y los que no han
+[3:20:22 - 3:20:29]  podido venir y que también tendrían que estar aquí, quizás por la cantidad
+[3:20:29 - 3:20:37]  de gente que no iba a entrar en el recinto, quizás sea el motivo, pero el coraje
+[3:20:38 - 3:20:44]  y la valentía que todos aquí han demostrado a lo largo del tiempo,
+[3:20:44 - 3:20:53]  desde el 2020 a esta parte, proteger, defender a su familia y su comunidad.
+[3:20:53 - 3:21:00]  Creo que acá todos los que están presentes han enfrentado persecuciones,
+[3:21:00 - 3:21:09]  coerciones, aprietes, algunos hasta llegaron a estar presos en la cárcel,
+[3:21:09 - 3:21:15]  se le han hecho causas judiciales, si bien fueron sobreseídos,
+[3:21:16 - 3:21:26]  pero bueno, la presión del poder, esa magnitud con todas sus manos invisibles
+[3:21:26 - 3:21:37]  para llegar a cada uno con un apriete personalizado y eso lo hemos vivido
+[3:21:37 - 3:21:40]  y lo estamos viviendo todavía al día de hoy.
+[3:21:40 - 3:21:48]  Hay gente que perdió su trabajo, hay gente que perdió la posibilidad
+[3:21:48 - 3:21:53]  de estar con su familia en momentos delicados y bueno, hay toda una situación
+[3:21:53 - 3:22:01]  que se ha generado desde el 2020 a la fecha y que nosotros nos hemos encargado
+[3:22:01 - 3:22:11]  de denunciar desde la más temprana fecha, esto lo comenzamos a hacer el 15 de febrero
+[3:22:11 - 3:22:20]  del 2020 cuando nos reunimos previo al decreto de necesidad y urgencia
+[3:22:20 - 3:22:26]  porque nos venía llamando la atención algo que era nuevo,
+[3:22:26 - 3:22:31]  que era un cambio de intencionalidad en los servicios de salud.
+[3:22:31 - 3:22:37]  ¿Por qué digo esto? Porque normalmente como epidemiólogos y sanitaristas
+[3:22:37 - 3:22:42]  venimos observando los fenómenos de salud y enfermedad en la población
+[3:22:42 - 3:22:49]  y también venimos observando el comportamiento de los servicios de salud
+[3:22:49 - 3:22:55]  para atender los problemas de salud en la población.
+[3:22:55 - 3:23:01]  ¿Y por qué hay que observar ambos fenómenos? Porque muchas veces
+[3:23:01 - 3:23:07]  por querer prevenir un daño en salud terminamos generando un mayor daño
+[3:23:07 - 3:23:15]  en la salud de la población. Daños por prevención, daños porque han utilizado
+[3:23:15 - 3:23:21]  herramientas que no eran adecuadas para ese problema de salud y me estoy
+[3:23:21 - 3:23:26]  refiriendo en general a la forma en que históricamente los servicios de salud
+[3:23:26 - 3:23:32]  han tratado a los problemas de salud en la población. Históricamente jamás
+[3:23:32 - 3:23:41]  se generó un discurso terrorista desde el Estado para aterrorizar a la población
+[3:23:41 - 3:23:46]  respecto de una enfermedad. Esto era un fenómeno nuevo, una intencionalidad
+[3:23:46 - 3:23:53]  nueva y un comportamiento nuevo de los servicios de salud y que no solamente
+[3:23:53 - 3:23:59]  ocurría en nuestro país, venía como una bajada de línea desde el extranjero
+[3:23:59 - 3:24:07]  y se veía como los patitos iban poniendo en fila para cumplir esas órdenes.
+[3:24:07 - 3:24:15]  Esto se vio en todos los países y se vio que prácticamente la Argentina,
+[3:24:15 - 3:24:22]  como muchos otros países, no tenían soberanía sanitaria. ¿Qué significa esto?
+[3:24:22 - 3:24:29]  Que la enfermedad es definida en el extranjero, que el método diagnóstico
+[3:24:29 - 3:24:34]  es definido en el extranjero, el kit reactivo para la determinación
+[3:24:35 - 3:24:42]  de la enfermedad o si está sano está definido y lo trae el extranjero.
+[3:24:42 - 3:24:50]  Y el tratamiento también lo establece el extranjero. Entonces, acá,
+[3:24:50 - 3:24:54]  ¿qué es lo que somos? Una sucursal que está cumpliendo lo que viene
+[3:24:54 - 3:24:59]  del extranjero. Entonces, ¿para qué tenemos un ministerio de salud?
+[3:24:59 - 3:25:05]  ¿Para qué tenemos un ANMAT? ¿Para qué tenemos otros tantos servicios?
+[3:25:12 - 3:25:18]  El título de esta reunión está bien puesto y a la vez llama mucho la atención
+[3:25:19 - 3:25:27]  porque preguntar qué tienen las vacunas, esta pregunta que sería lo más natural
+[3:25:27 - 3:25:32]  del mundo, hacerla desde el primer momento, allá por el 2020, cuando se empezó
+[3:25:32 - 3:25:37]  a hablar de las vacunas, cada vez que nosotros salíamos a hablar de este tema
+[3:25:37 - 3:25:44]  en la prensa, nos tiraban desde todos lados y nos han dicho de todo.
+[3:25:44 - 3:25:50]  Muy bien, ¿qué es lo que ha pasado? ¿Qué es lo que tenemos aquí?
+[3:25:51 - 3:25:57]  Que al día de hoy la gente se pregunta, ¿qué tienen esos frascos?
+[3:25:57 - 3:26:03]  Y simplemente la gente quiere saber la verdad, quiere saber que el Gobierno,
+[3:26:03 - 3:26:10]  que el ministerio de salud haga estas investigaciones con presupuesto oficial,
+[3:26:10 - 3:26:16]  con investigadores que nuestro país tiene y no que tengan que venir trabajadores
+[3:26:16 - 3:26:21]  independientes con sus horas de trabajo de Franco para venir a hacer este trabajo
+[3:26:22 - 3:26:25]  que no lo hizo el Estado.
+[3:26:25 - 3:26:31]  Entonces, ¿qué es necesario? Que hagamos una pueblada para que el Estado
+[3:26:31 - 3:26:36]  haga lo que debe hacer. Esto es una pregunta.
+[3:26:36 - 3:26:42]  Entonces nosotros entendemos que preguntar es interrogar, obviamente.
+[3:26:42 - 3:26:49]  Entonces si uno pregunta qué tiene los frascos y eso ya es poner en duda
+[3:26:49 - 3:26:51]  qué es lo que tiene.
+[3:26:51 - 3:26:57]  Entonces, por otro lado, también esta cuestión que he planteado en mi título
+[3:26:57 - 3:27:02]  de conferencia de Diez Minutos, que voy a tratar de hacerlo nueve,
+[3:27:02 - 3:27:10]  sin soberanía política y económica, no hay soberanía sanitaria.
+[3:27:12 - 3:27:21]  Porque esto que nos pasa en salud nos viene pasando, por ejemplo,
+[3:27:21 - 3:27:26]  con los animales de corral, con el ganado, con lo que se vende al exterior,
+[3:27:26 - 3:27:33]  ellos definen cuál es la vaca sana, ellos definen cuáles son las enfermedades
+[3:27:33 - 3:27:38]  que hay que testear, ellos definen todo desde el extranjero, la salud animal
+[3:27:38 - 3:27:42]  que está definida en el extranjero y la salud vegetal también.
+[3:27:42 - 3:27:47]  Nos vienen a decir qué tipo de productos hay que ponerle a los vegetales
+[3:27:47 - 3:27:51]  en el campo, nos vienen a decir qué tipo de productos hay que ponerle
+[3:27:51 - 3:27:54]  a los animales en la producción agropecuaria.
+[3:27:54 - 3:27:57]  Todo está definido en el extranjero.
+[3:27:58 - 3:28:04]  Entonces, ¿para qué estamos? ¿Para qué están los médicos, los veterinarios,
+[3:28:04 - 3:28:08]  los investigadores argentinos? ¿Para qué estamos?
+[3:28:08 - 3:28:13]  Es decir, esta otra cosa que también lo he dicho muchas veces,
+[3:28:13 - 3:28:18]  en el 2020 nos han quitado el título de médico a todos los médicos del país
+[3:28:19 - 3:28:23]  porque ningún médico podía tener potestad sobre sus pacientes para decirle
+[3:28:23 - 3:28:28]  no te pongas esto o ponete esto por indicación médica.
+[3:28:28 - 3:28:31]  No hubo ninguna indicación médica.
+[3:28:34 - 3:28:40]  Se hizo todo de manera compulsiva con el aparato mediático del poder
+[3:28:40 - 3:28:46]  público y privado, que ahí sí trabajan muy bien de la mano.
+[3:28:46 - 3:28:50]  Ahí sí que trabajan muy bien los políticos con los laboratorios
+[3:28:50 - 3:28:54]  haciéndole todo el rol de cumplidores.
+[3:28:55 - 3:29:01]  Entonces, a ver, muchachos, un poquito de dignidad.
+[3:29:01 - 3:29:05]  Si decimos que somos un país libre, ¿para qué queremos políticos
+[3:29:05 - 3:29:07]  si están pintados?
+[3:29:07 - 3:29:13]  Están pintados, no hacen nada, no toman ninguna determinación sobre esto.
+[3:29:13 - 3:29:19]  Acá hemos tenido la dignidad de una diputada que hizo con coraje
+[3:29:19 - 3:29:25]  y valentía lo que muchos otros no se animaron, callaron, fueron cómplices.
+[3:29:25 - 3:29:30]  La diputada Kiros tomó esta determinación y lo llevó adelante
+[3:29:30 - 3:29:35]  y seguramente debe tener aprietes, me imagino de todo tipo.
+[3:29:35 - 3:29:41]  Otra cosa, nosotros acá vamos a hablar 10 minutos, pero después van a quedar
+[3:29:41 - 3:29:48]  hablando de nosotros y mal durante tres años, porque a eso se dedican,
+[3:29:48 - 3:29:53]  para eso sí tienen plata, para pagar y en sobrar a los periodistas.
+[3:29:53 - 3:29:57]  También saludo a los periodistas independientes que están presentes
+[3:29:57 - 3:29:59]  aquí y que sé que les han pasado mal.
+[3:30:00 - 3:30:03]  Doctor Salazar Cisneros, permítame interrumpirlo.
+[3:30:03 - 3:30:06]  Resta 30 segundos.
+[3:30:06 - 3:30:07]  30 segundos.
+[3:30:07 - 3:30:11]  Todo lo que hicimos con el grupo de epidemiólogos argentinos
+[3:30:11 - 3:30:16]  metadisciplinarios, palabra que le agregó el epidemiólogo Mario Borini,
+[3:30:16 - 3:30:20]  yo primero en mi grupo, epidemiólogo argentino, Mario le agregó
+[3:30:20 - 3:30:24]  metadisciplinarios, está resumido en este libro que se llama
+[3:30:24 - 3:30:27]  La Saluda en Cuarentena en Busca la Verdad.
+[3:30:27 - 3:30:35]  Autores, coautores Mario Borini, Eduardo Llaves, coautor del libro,
+[3:30:35 - 3:30:40]  también quien les habla, el ingeniero Chavos Coi, que bueno, acá está presente
+[3:30:40 - 3:30:47]  la hermana, Torre Sechi, Torre Aliaga y el doctor Luis Mario Fernández Rizzo.
+[3:30:47 - 3:30:49]  Muchas gracias.
+[3:30:51 - 3:30:53]  Muchas gracias doctor, muy amable.
+[3:30:53 - 3:30:58]  Como siempre digo, una muy respetuosa interrupción para que todos puedan
+[3:30:58 - 3:31:01]  hacer uso de la palabra de acuerdo al programa previsto hasta las 20 horas,
+[3:31:02 - 3:31:05]  que es hasta el horario en que nos prestan las instalaciones.
+[3:31:05 - 3:31:10]  Vamos ahora a proceder a la presentación de nuestro próximo panelista.
+[3:31:10 - 3:31:15]  Él es doctor en física, ex profesor del departamento de física,
+[3:31:15 - 3:31:20]  donde dictó cursos de electromagnetismo, física de semiconductores,
+[3:31:20 - 3:31:24]  mecánica cuántica y optoelectrónica.
+[3:31:24 - 3:31:27]  Se desempeña como consultor en ingeniería biomédica y ambiental,
+[3:31:27 - 3:31:32]  con amplia experiencia en el desarrollo de dispositivos médicos y biomateriales,
+[3:31:33 - 3:31:38]  terapias de regeneración de tejidos, foto biomodulación y protección
+[3:31:38 - 3:31:39]  electromagnética.
+[3:31:39 - 3:31:43]  Damos la bienvenida al doctor Andrés Osols.
+[3:31:50 - 3:32:03]  Bueno, hay un enemigo oculto que le tenemos y que hace más efectivo
+[3:32:03 - 3:32:05]  todo el daño de lo inoculado y el medio ambiente.
+[3:32:06 - 3:32:12]  Hay un factor externo que nadie ha considerado hasta ahora,
+[3:32:12 - 3:32:15]  que justamente hoy mencionaron el tema de la nanotecnología,
+[3:32:15 - 3:32:20]  el gróxido de grafeno, los metales pesados y hay hasta partículas
+[3:32:20 - 3:32:24]  que son nanolipídicas con carga positiva.
+[3:32:24 - 3:32:27]  Imagínense que si ustedes en el cuerpo tienen un combo de materiales
+[3:32:28 - 3:32:31]  que son conductores, es obvio que van a responder a un campo electromagnético.
+[3:32:31 - 3:32:34]  Nosotros mismos somos un ser electromagnético, nuestro corazón,
+[3:32:34 - 3:32:40]  nuestro cerebro emite señales de microvoltios de tensión, milésima de voltios.
+[3:32:40 - 3:32:41]  Entonces, ¿qué pasa?
+[3:32:41 - 3:32:44]  Si analizamos por ejemplo qué factores hay, esto me lo compartió el doctor
+[3:32:44 - 3:32:49]  Álvaro Berriz, un doctor en química, biólogo molecular,
+[3:32:49 - 3:32:52]  en donde estamos viendo el mapa del mismo Ministro de Salud.
+[3:32:53 - 3:32:57]  Esa última diapositiva implica la mortalidad por poliamilitis en Argentina
+[3:32:57 - 3:33:00]  y cuál es la edad a que mueren los chicos.
+[3:33:00 - 3:33:03]  El mapa anterior que está en el centro representa la distribución
+[3:33:03 - 3:33:06]  de las antenas de la cuarta generación, lo que llaman 4G,
+[3:33:06 - 3:33:09]  que la tenemos difundida en toda la Argentina y se está extendiendo
+[3:33:09 - 3:33:13]  actualmente la tecnología 5G, que es de quinta generación.
+[3:33:13 - 3:33:17]  Si ven también mapas, el primero respecto a la contaminación con el arsénico,
+[3:33:17 - 3:33:21]  todo esto es un combo mortal, lo estamos aspirando, lo estamos respirando,
+[3:33:21 - 3:33:25]  lo estamos tomando todos los días y encima estamos inmersos
+[3:33:25 - 3:33:26]  en un horno microondas.
+[3:33:26 - 3:33:29]  Ustedes no se dan cuenta, ahora que estamos comunicándonos,
+[3:33:29 - 3:33:31]  estamos recibiendo radiación electromagnética.
+[3:33:31 - 3:33:34]  Esta fue desarrollada desde la Segunda Guerra Mundial
+[3:33:34 - 3:33:37]  y el primer evento singular fue la fiebre española,
+[3:33:37 - 3:33:41]  que se originó poco después de la instalación de las torres de alta tensión.
+[3:33:41 - 3:33:44]  Qué casualidad, esto que el doctor Cowan lo muestra muy bien.
+[3:33:44 - 3:33:48]  Cada vez que hay una nueva tecnología está ocurriendo un desastre
+[3:33:48 - 3:33:50]  en el ámbito de la salud.
+[3:33:50 - 3:33:55]  Fíjense que este es un mapa de una fotografía de la revista Lancet,
+[3:33:55 - 3:33:58]  que supuestamente es algo así como un poco menos que los Evangelios
+[3:33:58 - 3:34:03]  de la medicina y publica un gráfico de los cuatro décadas que van hasta el 2010
+[3:34:03 - 3:34:07]  donde compara en verde la radiación que hay de fondo de la Tierra
+[3:34:07 - 3:34:10]  a una frecuencia de 1 GHz.
+[3:34:10 - 3:34:14]  Nosotros tenemos sistema de comunicación de 2,54 GHz y 5,8,
+[3:34:14 - 3:34:17]  que cualquier niño de primario sabe de qué se trata,
+[3:34:17 - 3:34:19]  a más frecuencia, a más velocidad de comunicación.
+[3:34:19 - 3:34:23]  Pero qué pasa, en cuatro décadas, 40 años hasta el década de 2010,
+[3:34:23 - 3:34:26]  fíjense que no fue actualizada hasta los 15 años anteriores,
+[3:34:26 - 3:34:30]  aumentó la dosis de radiación que recibimos un trillón de veces.
+[3:34:30 - 3:34:34]  Lisa Simpson se preguntaría, ¿no sería malo eso?
+[3:34:34 - 3:34:38]  Un trillón de veces más que la deuda argentina en el exterior.
+[3:34:38 - 3:34:42]  Es un millón por un millón por un millón, esa dosis que recibimos
+[3:34:42 - 3:34:43]  hasta el tiempo.
+[3:34:43 - 3:34:48]  No quiero pensar si Lancet publica un artículo actual a cuánto nos vamos.
+[3:34:48 - 3:34:52]  Está la red o la estructura de la tecnología 5 G que está difundiéndose,
+[3:34:52 - 3:34:54]  es una energía dirigida.
+[3:34:54 - 3:34:56]  ¿Y qué pasa después de aplicarla?
+[3:34:56 - 3:34:59]  Aumentó la mortalidad de la gente, obviamente potenciando los daños
+[3:35:00 - 3:35:03]  anteriores, esta es una estadística de Nueva Zelanda.
+[3:35:03 - 3:35:07]  Se incrementó la mortalidad justamente en el despliegue en paralelo,
+[3:35:07 - 3:35:11]  con los pinchazos, sino con la tecnología de cuarta y quinta generación.
+[3:35:11 - 3:35:16]  Es más, la fertilidad humana ha disminuido, en las zonas más pobladas,
+[3:35:16 - 3:35:19]  por ejemplo en Nueva York, ha disminuido la fertilidad un 80%
+[3:35:19 - 3:35:21]  durante el periodo de encierro.
+[3:35:21 - 3:35:24]  Qué raro, disminuyó la fertilidad humana.
+[3:35:24 - 3:35:27]  En cambio, en las zonas urbanas no es tan grave el problema.
+[3:35:27 - 3:35:31]  Entonces uno se hace la pregunta, ¿cuáles son los factores que producen este daño?
+[3:35:31 - 3:35:34]  Son dos básicos, uno es el estrés oxidativo,
+[3:35:34 - 3:35:37]  que lo genera justamente la reacción electromagnética,
+[3:35:37 - 3:35:42]  la interacción con las moléculas que en el cuerpo generan la ionización,
+[3:35:42 - 3:35:45]  de tal forma que aparece la pérdida de electrones,
+[3:35:45 - 3:35:48]  y que aparece con la pérdida de electrones moléculas con carga positiva,
+[3:35:48 - 3:35:50]  ya sean moléculas inorgánicas u orgánicas,
+[3:35:50 - 3:35:53]  y esas actúan como un torrente que intoxica todo el cuerpo
+[3:35:54 - 3:35:56]  a un nivel por encima de lo normal.
+[3:35:56 - 3:35:59]  Si nosotros estamos calzados como estamos actualmente,
+[3:35:59 - 3:36:03]  no tenemos contacto con la tierra y no recibimos el flujo de electrones
+[3:36:03 - 3:36:07]  para compensar el electrón faltante que hace la molécula neutra.
+[3:36:07 - 3:36:10]  Esos radicales libres son tremendamente peligrosos.
+[3:36:10 - 3:36:14]  El otro factor es el que produce la rotura del ADN.
+[3:36:14 - 3:36:17]  Escuchen bien, no se necesita radiación ionizante
+[3:36:18 - 3:36:21]  la que proviene del ámbito nuclear, como yo estuve en la década del 80,
+[3:36:21 - 3:36:26]  sino que necesito pequeñas ataques al sistema de las mitocondrias.
+[3:36:26 - 3:36:29]  Una vez que la mitocondria, que es un pequeño organito,
+[3:36:29 - 3:36:32]  que hay 1500 por ejemplo las células neurológicas,
+[3:36:32 - 3:36:36]  se produce daño, se produce un daño al cromosoma
+[3:36:36 - 3:36:38]  que está dentro del núcleo de la célula.
+[3:36:38 - 3:36:41]  Y una vez que estos radicales libres van como golpeteando
+[3:36:42 - 3:36:44]  con frecuencia el ADN, termina por romperlo.
+[3:36:45 - 3:36:47]  Yo mismo hace tres años no lo creía
+[3:36:47 - 3:36:49]  y tengo que declarar mi ignorancia respecto a eso.
+[3:36:49 - 3:36:53]  Y esto es un efecto que está publicado en muchas publicaciones
+[3:36:53 - 3:36:54]  académicas oficiales.
+[3:36:55 - 3:36:58]  Hay libros enteros y esto fue sabido desde la década del 10
+[3:36:59 - 3:37:04]  que el mecanismo secundario de agresión con los radicales libres
+[3:37:04 - 3:37:07]  produce efectos genotóxicos y termina con un cáncer.
+[3:37:07 - 3:37:10]  La cantidad de cánceres que está creciendo a nivel mundial
+[3:37:10 - 3:37:13]  es espeluznante, particularmente los cánceres cerebrales.
+[3:37:13 - 3:37:16]  Y del mismo lado que estamos usando el celular, qué casualidad.
+[3:37:16 - 3:37:18]  ¿De qué pasa?
+[3:37:18 - 3:37:22]  ¿Qué es lo que ocurre con estas señales de radiofrecuencia?
+[3:37:22 - 3:37:25]  Aumentan la frecuencia de la señal portadora,
+[3:37:25 - 3:37:28]  que son los famosos 2,45 GHz, 5,8
+[3:37:28 - 3:37:32]  digamos a los 6, a los 70 GHz que es lo que pretende el on mask.
+[3:37:32 - 3:37:36]  O sea, quiere cocinarnos el cerebro poco a poco, fue lo lento.
+[3:37:36 - 3:37:38]  Pero ¿cuál es el daño que se produce?
+[3:37:38 - 3:37:42]  Esto es un libro publicado con algunas referencias.
+[3:37:42 - 3:37:44]  Tiene 127 páginas de referencias geográficas
+[3:37:44 - 3:37:46]  de un investigador en bioingeniería
+[3:37:46 - 3:37:48]  por el daño de las radiaciones pulsantes.
+[3:37:48 - 3:37:50]  ¿Qué producen las radiaciones pulsantes?
+[3:37:50 - 3:37:52]  Es la que están contenidas en las radiaciones.
+[3:37:52 - 3:37:54]  Son frecuencias bajas, como ustedes ven,
+[3:37:54 - 3:37:57]  una señal real tomada en un siloscopio
+[3:37:57 - 3:37:59]  de una señal de Wi-Fi que están usando actualmente ustedes
+[3:37:59 - 3:38:01]  con el teléfono celular.
+[3:38:01 - 3:38:03]  Cada décima segundo se emite un pulso.
+[3:38:03 - 3:38:08]  Ese pulso llega a la pared de la membrana celular
+[3:38:08 - 3:38:11]  y abre lo que llaman canales regulados por tensión.
+[3:38:11 - 3:38:14]  Y esos canales regulados por tensión son como relés,
+[3:38:14 - 3:38:16]  que cuando yo aplico una tensión se abren.
+[3:38:17 - 3:38:19]  Pero estas señales pulsadas son de tal intensidad
+[3:38:19 - 3:38:22]  que ahí está puesto una escala donde la intensidad de la señal
+[3:38:22 - 3:38:25]  aumenta 70 veces en el momento que ocurre el pulso
+[3:38:25 - 3:38:27]  respecto a la radiación de fondo.
+[3:38:27 - 3:38:30]  Y eso lo que termina abriendo el canal, por ejemplo, de calcio,
+[3:38:30 - 3:38:33]  y entran sillones de calcio y inundan a toda la célula
+[3:38:33 - 3:38:35]  y generan un daño en la mitocondria.
+[3:38:35 - 3:38:38]  La mitocondria genera el ATP, que es la molécula
+[3:38:38 - 3:38:40]  que genera la energía dentro del organismo.
+[3:38:41 - 3:38:43]  Si muere la mitocondria, mueremos nosotros también
+[3:38:43 - 3:38:45]  y muere la célula, por supuesto.
+[3:38:45 - 3:38:46]  Entonces, ¿qué pasa?
+[3:38:46 - 3:38:48]  Estas radiaciones pulsadas no fueron observadas
+[3:38:48 - 3:38:50]  en todos los experimentos que se hicieron animales,
+[3:38:50 - 3:38:53]  sino que tomando señales reales de un teléfono celular
+[3:38:53 - 3:38:54]  yo puedo hacer un estrago.
+[3:38:54 - 3:38:57]  ¿Y por qué aumento más el estrago?
+[3:38:57 - 3:39:00]  Cuando hago lo siguiente que aparece en la diapositiva.
+[3:39:00 - 3:39:02]  A la derecha ven que una serie de...
+[3:39:02 - 3:39:03]  Parece lóbulos de una flor.
+[3:39:03 - 3:39:06]  Esos lóbulos de una flor se llaman HACES dirigidos.
+[3:39:06 - 3:39:09]  Es tecnología militar de los que están usándose contra los civiles.
+[3:39:09 - 3:39:12]  Esto fue confesado por los inventores de la tecnología militar.
+[3:39:12 - 3:39:14]  No es, digamos, inventado por mí.
+[3:39:14 - 3:39:16]  Yo trabajé en radiación no yonizante y ionizante.
+[3:39:16 - 3:39:19]  Trabajé también con láseres de muy alta energía
+[3:39:19 - 3:39:22]  en fotolitografía para uso médico en Fort Collins.
+[3:39:22 - 3:39:24]  Si eso siguió para el microchip, no lo sé.
+[3:39:24 - 3:39:26]  Tal vez sea culpable.
+[3:39:26 - 3:39:28]  Entonces hay una serie de síntomas que están ocurriendo.
+[3:39:28 - 3:39:31]  Daño mitocondrial, daño de inflamación endotoleal.
+[3:39:32 - 3:39:35]  El doctor Enrique Ferracani me insistió muchísimo.
+[3:39:35 - 3:39:38]  Él publicó un artículo en donde vincula el famoso COVID
+[3:39:39 - 3:39:41]  con el tema de las radiaciones.
+[3:39:41 - 3:39:44]  Lo pone como un síndrome idiopático agudo.
+[3:39:44 - 3:39:47]  O sea, como un síndrome de origen desconocido,
+[3:39:47 - 3:39:48]  pero lo pone como otro síntoma.
+[3:39:49 - 3:39:51]  Actualmente están creciendo la cantidad de trabajo
+[3:39:51 - 3:39:54]  que hacen la correlación entre los síntomas del COVID
+[3:39:54 - 3:39:58]  que son idénticos a una inflamación de los endotelios.
+[3:39:58 - 3:40:01]  Los endotelios son la capa interna de los vasos sanguíneos
+[3:40:01 - 3:40:04]  que cuando uno se achica, imagínese un vaso capilar
+[3:40:04 - 3:40:08]  que vaya a los pulmones, genera síndrome agudo respiratorio.
+[3:40:08 - 3:40:11]  Qué casualidad, ¿no? Porque se cerró el vaso sanguíneo.
+[3:40:11 - 3:40:14]  Y además si yo esfuerzo el campo, termino por romper
+[3:40:15 - 3:40:17]  el endotelio y se produce el sangrado.
+[3:40:17 - 3:40:20]  Y una vez que ocurre el sangrado, empieza el proceso curativo,
+[3:40:20 - 3:40:22]  es decir, la fibrosis.
+[3:40:22 - 3:40:25]  Y la fibrosis obstruye los vasos capilares que van a los pulmones,
+[3:40:26 - 3:40:28]  con lo cual tengo baja saturación de oxígeno
+[3:40:28 - 3:40:29]  y además se observa otro cosa.
+[3:40:30 - 3:40:33]  Otra situación, que es que los glóbulos rojos
+[3:40:33 - 3:40:36]  se apelmazan entre sí por el efecto Roulot,
+[3:40:37 - 3:40:39]  que es que se pegan los glóbulos rojos entre sí.
+[3:40:39 - 3:40:42]  Con 10 minutos, a 15 minutos de exposición,
+[3:40:42 - 3:40:44]  a la radiación de un teléfono celular,
+[3:40:44 - 3:40:47]  una persona sana puede tener un cuadro de obstrucción
+[3:40:47 - 3:40:49]  de los vasos sanguíneos.
+[3:40:49 - 3:40:52]  Eso se ha visto y se ha filmado y fue publicado el año pasado.
+[3:40:52 - 3:40:53]  Entonces, ¿qué pasa?
+[3:40:53 - 3:40:55]  Están aumentando los casos de cáncer.
+[3:40:55 - 3:40:59]  Esto es un trabajo que está hecho con dos estadísticas
+[3:40:59 - 3:41:01]  de años diferentes en Suecia,
+[3:41:01 - 3:41:05]  donde se muestra la correlación con el criterio de Bratton Hill,
+[3:41:05 - 3:41:08]  que es el que siempre el Dr. Ser me observa,
+[3:41:08 - 3:41:10]  en donde se establece la correlación entre crecimiento
+[3:41:10 - 3:41:13]  de gliomas, cánceres cerebrales,
+[3:41:13 - 3:41:16]  que aumenta en relación a los años de uso del celular.
+[3:41:16 - 3:41:20]  Entonces, tomando datos patológicos de gente diagnosticada
+[3:41:20 - 3:41:23]  hicieron un interrogatorio.
+[3:41:23 - 3:41:24]  Usted está usando el celular cuántas horas,
+[3:41:25 - 3:41:27]  desde qué época, en qué condiciones.
+[3:41:27 - 3:41:30]  Resulta que la probabilidad de tener un glioma cerebral
+[3:41:30 - 3:41:33]  después de 20 años de uso celular es de un 100%.
+[3:41:35 - 3:41:37]  ¿Entienden la gravedad del problema?
+[3:41:37 - 3:41:41]  70% si estamos usándolo una cantidad de veces más pequeña.
+[3:41:41 - 3:41:43]  Y ahí hay un cuadro comparativo.
+[3:41:43 - 3:41:44]  Esto no es ficción.
+[3:41:45 - 3:41:46]  Es una triste realidad.
+[3:41:46 - 3:41:48]  Me están matando con la reacción.
+[3:41:48 - 3:41:51]  Este es un cuadro comparativo hecho con un especialista
+[3:41:51 - 3:41:54]  en ecografía donde una persona sana en la venapoplitia
+[3:41:54 - 3:41:59]  de la rodilla, exponiendo al paciente a 10 minutos
+[3:41:59 - 3:42:01]  de exposición al celular, empiezan a aparecer trombos.
+[3:42:01 - 3:42:04]  O sea que uno puede hacer el diagnóstico invivo
+[3:42:05 - 3:42:06]  sin necesidad de sacar una muestra de sangre
+[3:42:06 - 3:42:08]  como Marcela Witte había sugerido.
+[3:42:08 - 3:42:10]  Se puede sacar una muestra de sangre,
+[3:42:10 - 3:42:13]  poner el celular al lado en una cabra de jaula de Faraday
+[3:42:13 - 3:42:16]  y ahí la doy a ver que se va trombosando la sangre.
+[3:42:16 - 3:42:18]  Más lo vimos en Córdoba.
+[3:42:18 - 3:42:19]  Y me quedé yo mismo sorprendido.
+[3:42:19 - 3:42:21]  ¿Quién tiene prendido el celular?
+[3:42:21 - 3:42:23]  Y confesaron varias personas que tenían prendido
+[3:42:23 - 3:42:25]  cuando queríamos ver otro efecto.
+[3:42:25 - 3:42:28]  Efectivamente los gúblos rojos son conductores eléctricos.
+[3:42:28 - 3:42:32]  La hemoglobina en su núcleo tiene hierro que es conductor.
+[3:42:32 - 3:42:35]  Doctor DeSoles, por favor, me disculpa,
+[3:42:35 - 3:42:37]  le resta un minuto de tiempo.
+[3:42:37 - 3:42:38]  De acuerdo.
+[3:42:38 - 3:42:40]  La normativa del año 96 del ENACOM,
+[3:42:40 - 3:42:42]  que es el centro regulador de las radiaciones,
+[3:42:42 - 3:42:46]  permite un miliwatt de potencia por centímetro cuadrado
+[3:42:46 - 3:42:47]  de nuestra piel.
+[3:42:47 - 3:42:50]  ¿Sabe cuánto estamos expuestos cuando viajamos en un colectivo?
+[3:42:50 - 3:42:51]  Nada más todavía.
+[3:42:51 - 3:42:54]  Y después sorprende que la gente va a tener un infarto
+[3:42:54 - 3:42:57]  o sorpetencia los daños que lo producen las vacunas.
+[3:42:57 - 3:43:00]  Hay videos filmados de gente que queda fulminado
+[3:43:00 - 3:43:02]  usando un celular.
+[3:43:02 - 3:43:03]  Está filmado, no es que es imaginación
+[3:43:03 - 3:43:06]  de una película de terror o ciencia ficción.
+[3:43:06 - 3:43:07]  Entonces están violando.
+[3:43:07 - 3:43:10]  Es decir, no se ha actualizado la norma del ENACOM
+[3:43:10 - 3:43:12]  porque no quieren escuchar al doctor Balcarce de Estado,
+[3:43:12 - 3:43:14]  al doctor Dusset presentando notas.
+[3:43:14 - 3:43:15]  Y resulta que la gente de ENACOM
+[3:43:15 - 3:43:18]  ignora completamente la biología elemental.
+[3:43:19 - 3:43:21]  No quiere escuchar porque yo podría ser un excelente vendedor
+[3:43:21 - 3:43:23]  de todo el sistema de telecomunicaciones
+[3:43:23 - 3:43:25]  porque conozco la tecnología y la desarrollo,
+[3:43:26 - 3:43:27]  pero tengo que saber también de biología
+[3:43:27 - 3:43:30]  cuando me pongo a opinar, tengo que ponerme a estudiar
+[3:43:30 - 3:43:32]  y por eso estoy en un área de biomérica.
+[3:43:32 - 3:43:34]  Esto me volvió a apodos como anti-vacuna
+[3:43:34 - 3:43:36]  y agregaron también terraplanista
+[3:43:36 - 3:43:38]  para ponerlo más enfático.
+[3:43:38 - 3:43:41]  Me está prohibido dar esta charla en la Facultad de Ingeniería.
+[3:43:42 - 3:43:45]  Doctor Solz, debemos agradecerle por su tiempo,
+[3:43:46 - 3:43:48]  por su exposición.
+[3:43:48 - 3:43:52]  Ha sido muy amable.
+[3:43:52 - 3:43:54]  Como siempre decimos, disculpen por favor la interrupción,
+[3:43:54 - 3:43:57]  pero necesitamos que todos puedan hacer su exposición.
+[3:43:57 - 3:44:02]  El prólogo, van a encontrar que Millet sabía el problema.
+[3:44:02 - 3:44:04]  ¿Y ya lo ven?
+[3:44:04 - 3:44:05]  Pandenomics.
+[3:44:05 - 3:44:09]  Brea en el prólogo.
+[3:44:09 - 3:44:12]  Pandenomics, Javier Millet.
+[3:44:12 - 3:44:14]  Muchísimas gracias.
+[3:44:16 - 3:44:21]  Vamos a dar paso a continuación a nuestro próximo panelista.
+[3:44:21 - 3:44:23]  Es abogado por la Universidad de Buenos Aires
+[3:44:23 - 3:44:26]  y doctorando en Ciencias Jurídicas en la UCA.
+[3:44:26 - 3:44:30]  Desde 1986 trabaja en el Fuero Penal Económico
+[3:44:30 - 3:44:33]  donde ha desempeñado funciones en fiscalías,
+[3:44:33 - 3:44:35]  cámaras y juzgados nacionales.
+[3:44:35 - 3:44:39]  Es docente universitario, autor de publicaciones jurídicas
+[3:44:39 - 3:44:42]  y ha participado activamente en organizaciones académicas
+[3:44:42 - 3:44:44]  y profesionales.
+[3:44:44 - 3:44:48]  Damos la bienvenida al doctor Andrés González Balcarce.
+[3:44:50 - 3:44:52]  Bueno, gracias.
+[3:44:52 - 3:44:56]  Gracias a Martín Menem porque muestra además,
+[3:44:56 - 3:45:01]  y ya antes lo anunció, una voluntad de defender la vida
+[3:45:01 - 3:45:04]  de las personas, que es otra cuestión también,
+[3:45:04 - 3:45:09]  la ley de abortos que está pendiente desde 2021.
+[3:45:11 - 3:45:14]  Bueno, lo que creo que es importante señalar
+[3:45:14 - 3:45:19]  que ya no se entiende que no se haya querido debatir
+[3:45:19 - 3:45:20]  estas cuestiones porque Karl Popper,
+[3:45:20 - 3:45:23]  que es el gran epistemólogo del siglo XX,
+[3:45:23 - 3:45:28]  ya planteaba que la ciencia es un conocimiento por las causas
+[3:45:28 - 3:45:33]  a través de hipótesis o conjeturas metódicas, ordenadas,
+[3:45:33 - 3:45:36]  sentibles de ser transmitidas a las demás y dialogada o crítica
+[3:45:36 - 3:45:39]  por definición, de manera que no se entiende la actitud cerrada
+[3:45:39 - 3:45:42]  al diálogo, me acuerdo cuando en un programa de televisión
+[3:45:42 - 3:45:48]  el doctor Borini, el periodista, dijo, no, no puede seguir hablando
+[3:45:48 - 3:45:50]  diciendo esto, es una cosa increíble,
+[3:45:50 - 3:45:52]  palabras más, palabras menos.
+[3:45:52 - 3:45:54]  Lo cierto es que desde un principio, en el 2020,
+[3:45:54 - 3:45:56]  hemos venido haciendo presentaciones,
+[3:45:56 - 3:45:59]  ya incluso en el Senado, antes a diputados,
+[3:46:00 - 3:46:05]  hubo 10 votos por eso en contra, viendo a través de,
+[3:46:05 - 3:46:07]  con un colega, el doctor Alfredo Kimba,
+[3:46:07 - 3:46:10]  un simpatizante también de la democracia cristiana
+[3:46:10 - 3:46:11]  y de la razón civil en la que yo me encuentro,
+[3:46:11 - 3:46:13]  unió por lo hecho de las personas,
+[3:46:13 - 3:46:17]  cuestiones que ya se anunciaban por los mismos médicos,
+[3:46:17 - 3:46:20]  o sea, yo soy abogado pero sigo a los médicos en esto.
+[3:46:20 - 3:46:25]  Y me acuerdo que un voluntario, Sebastán Gaudi,
+[3:46:25 - 3:46:32]  en el Hospital Militar, respecto a estas vacunas contra el COVID
+[3:46:32 - 3:46:34]  para la laboratorio astracénica, preguntado públicamente
+[3:46:34 - 3:46:39]  por Canal 13 de qué le han advertido que le podía pasar,
+[3:46:39 - 3:46:42]  respondió públicamente al respecto que no puedo tener hijos,
+[3:46:42 - 3:46:44]  no voy a poder tener familia durante dos años
+[3:46:44 - 3:46:47]  que todo es muy confidencial,
+[3:46:47 - 3:46:50]  que afecta el aparato reproductor y que la fertilidad,
+[3:46:50 - 3:46:52]  como también han señalado profesionales de salud,
+[3:46:52 - 3:46:55]  como por ejemplo la doctora Roxana Bruno,
+[3:46:55 - 3:46:57]  como explicó en una videoconferencia de 300 personas
+[3:46:57 - 3:47:01]  que tuvo entonces con el presidente
+[3:47:01 - 3:47:02]  de la democracia cristiana nacional,
+[3:47:02 - 3:47:03]  la doctora Malita Sosa,
+[3:47:03 - 3:47:06]  lo que conllevaría una esterilización temporal,
+[3:47:06 - 3:47:10]  lo cual viola la Convención para la Prevención y Sanción
+[3:47:10 - 3:47:13]  del Delito de Genocidio, en sus artículos dos,
+[3:47:13 - 3:47:14]  que establece la sanción o pena.
+[3:47:15 - 3:47:19]  En artículo tres, a funcionarios, gobernantes y particulares
+[3:47:19 - 3:47:21]  que incurran en sometimiento intencional del grupo
+[3:47:22 - 3:47:25]  a condiciones de existencia que hayan de acarrear
+[3:47:25 - 3:47:29]  a su destrucción en forma total o parcial.
+[3:47:29 - 3:47:31]  Por lo tanto, entonces, hicimos un pedido de veto
+[3:47:32 - 3:47:34]  al entonces presidente Alberto Fernández
+[3:47:34 - 3:47:37]  a raíz de las tres cláusulas que sabemos que tiene
+[3:47:37 - 3:47:42]  la ley actualmente vigente y además aclaramos
+[3:47:42 - 3:47:46]  con Alfonso López Quintas que nos parece realmente deplorable
+[3:47:46 - 3:47:48]  que como él ya lo señaló en su libro
+[3:47:48 - 3:47:49]  El Secuestro del Lenguaje,
+[3:47:49 - 3:47:52]  lo había explicado antes el licenciado anterior,
+[3:47:52 - 3:47:57]  no se puede incurrir en adjetivos calificativos,
+[3:47:57 - 3:48:00]  peyorativos que suenan mal para manipular a las personas
+[3:48:00 - 3:48:04]  en una sociedad democrática en la que todos son personas
+[3:48:04 - 3:48:07]  inteligentes, libres y responsables y que deben dar cuenta
+[3:48:07 - 3:48:12]  de sus actos, pero a través del intercambio dialogal
+[3:48:12 - 3:48:15]  que se puede transmitir la verdad como estamos haciendo
+[3:48:15 - 3:48:18]  en este encuentro que felizmente agradezco a la diputada
+[3:48:18 - 3:48:22]  María Lúqueros que lo ha permitido y en la ejecución.
+[3:48:22 - 3:48:25]  Estas tres cláusulas que tiene la ley es la de convenciedad
+[3:48:25 - 3:48:27]  que ya se expuso y el doctor Roca,
+[3:48:27 - 3:48:31]  la de indemnidad patrimonial, la prórroga de jurisdicción
+[3:48:31 - 3:48:33]  a favor de la jurisdicción extranjera,
+[3:48:34 - 3:48:36]  lo cual es claramente contrario al artículo primero
+[3:48:36 - 3:48:38]  del Código Civil y Comercial de la Nación
+[3:48:38 - 3:48:40]  que establece que la competencia atribuida
+[3:48:40 - 3:48:42]  a los tribunales nacionales es improrrogable,
+[3:48:42 - 3:48:47]  como decía acá Salazar, es incomprensible
+[3:48:47 - 3:48:50]  porque la Nación Argentina que siempre ha tenido
+[3:48:50 - 3:48:54]  un predominio en lo moral y un liderazgo en América
+[3:48:54 - 3:48:58]  se someta completamente como ocurrió en la pandemia
+[3:48:58 - 3:49:02]  con un gobernante socialdemócrata que vilmente violó
+[3:49:02 - 3:49:03]  el artículo 116 de la Constitución Nacional
+[3:49:04 - 3:49:06]  que dice que estos asuntos tienen que estar sometidos
+[3:49:06 - 3:49:08]  a la Corte Suprema de Justicia de la Nación
+[3:49:08 - 3:49:12]  y a los tribunales donde deben aplicárselas
+[3:49:12 - 3:49:14]  las leyes de la Nación.
+[3:49:14 - 3:49:18]  Por otra parte, en realidad estaban en cuestión
+[3:49:18 - 3:49:21]  de derechos personalísimos a la integridad psíquica,
+[3:49:21 - 3:49:25]  física, fisiológica y hasta el derecho a la vida
+[3:49:25 - 3:49:29]  porque lo hemos visto además con gimnastas,
+[3:49:30 - 3:49:33]  con jugadores de fútbol que caían en el campo de juego
+[3:49:34 - 3:49:36]  y parecía que nadie podía hablar del asunto
+[3:49:36 - 3:49:38]  cuando es evidente y todos lo sabemos,
+[3:49:38 - 3:49:40]  esta es la prueba más acabada y evidente
+[3:49:40 - 3:49:42]  de qué es lo que contienen las vacunas contra el Covid.
+[3:49:42 - 3:49:45]  No cabe en dudas frente a los hechos.
+[3:49:48 - 3:49:50]  Gimnastas que estaban en muy buen estado de salud
+[3:49:50 - 3:49:54]  y entonces ha tenido lugar, prima fase,
+[3:49:54 - 3:49:56]  una sistemática violación de los derechos humanos,
+[3:49:56 - 3:49:58]  de los derechos de las personas,
+[3:49:58 - 3:50:02]  por lo que en realidad no solo se ha violado la Constitución
+[3:50:02 - 3:50:05]  que reconoce el derecho a la vida y el derecho a la salud
+[3:50:05 - 3:50:08]  de las personas en la primera parte de la Constitución
+[3:50:08 - 3:50:11]  y en las convenciones internacionales del artículo 75 y 1622,
+[3:50:11 - 3:50:13]  sino que además se ha violado la ley de procedimientos
+[3:50:14 - 3:50:18]  administrativos por ir contra la ley aplicable
+[3:50:18 - 3:50:20]  y se ha ido, como dijimos, contra la convención
+[3:50:20 - 3:50:23]  para la prevención y sanción del delito de genocidio
+[3:50:23 - 3:50:25]  que expresamente establece sanciones,
+[3:50:26 - 3:50:28]  como acabamos de decir, a funcionarios, gobernantes
+[3:50:28 - 3:50:31]  o particulares que sometieran intencionalmente
+[3:50:31 - 3:50:32]  a grupos o condiciones de existencia
+[3:50:32 - 3:50:34]  que hayan de acarrear su destrucción,
+[3:50:35 - 3:50:36]  ya sea aún parcial,
+[3:50:37 - 3:50:39]  así como también las medidas destinadas
+[3:50:39 - 3:50:42]  a impedir los nacimientos en el seno de un grupo social,
+[3:50:42 - 3:50:45]  como lo decía por televisión Sebastián Gaudio,
+[3:50:45 - 3:50:49]  que debía mantener incluso esto
+[3:50:49 - 3:50:51]  y que iba a llevarse a Estados Unidos
+[3:50:51 - 3:50:53]  como si no se estuviera haciendo acá en la Argentina
+[3:50:53 - 3:50:55]  los experimentos, una cosa insólita.
+[3:50:55 - 3:50:59]  Y al mismo tiempo que se trasladaba a los Estados compradores
+[3:50:59 - 3:51:01]  parte de los riesgos propios del desarrollo
+[3:51:01 - 3:51:03]  de una vacuna de características tan distintivas
+[3:51:03 - 3:51:06]  como la destinada a generar inmunidad química contra el Covid,
+[3:51:06 - 3:51:08]  cuando en el Perú el doctor Manolo Fernández
+[3:51:08 - 3:51:12]  hizo una vacuna con pruebas en aves como corresponde,
+[3:51:12 - 3:51:14]  ya que a veces parece que la emergencia,
+[3:51:14 - 3:51:17]  no sé si facilitaba la alucinación o la demencia
+[3:51:17 - 3:51:19]  para hacer cualquier cosa.
+[3:51:19 - 3:51:22]  Y no obstante nunca fue importada a la Argentina
+[3:51:22 - 3:51:26]  ya que hablaban de una vacuna contra el Covid.
+[3:51:26 - 3:51:28]  Nosotros cuando no tenemos nada que ver
+[3:51:29 - 3:51:31]  y hay un presidente de la Argentina,
+[3:51:31 - 3:51:33]  el doctor Arturo Humberto Illia,
+[3:51:33 - 3:51:35]  más allá de que no sea del partido que yo formo parte,
+[3:51:35 - 3:51:38]  que tuvo la dignidad de sancionar la ley de control
+[3:51:38 - 3:51:40]  de drogas y medicamentos y por eso fue
+[3:51:40 - 3:51:43]  junto con la Nacional Militar separado de su cargo.
+[3:51:43 - 3:51:46]  Pero no tuvo esa dignidad el presidente Alberto Fernández,
+[3:51:46 - 3:51:48]  lamentablemente, cuando debía repetar
+[3:51:49 - 3:51:51]  las declaraciones de derechos y garantías de la Constitución
+[3:51:52 - 3:51:54]  siendo profesor del derecho y del derecho penal
+[3:51:54 - 3:51:59]  y no entendemos que además ahora se haya llamado a silencio
+[3:51:59 - 3:52:03]  y que ni siquiera lo escuchamos para poder entender
+[3:52:03 - 3:52:06]  siquiera qué es lo que hacía cuando empezó
+[3:52:06 - 3:52:09]  con su primer decreto que planteamos recursos de amparo
+[3:52:09 - 3:52:13]  para representarla, no solo como miembro de una asociación civil,
+[3:52:13 - 3:52:16]  sino al bien común, por una cuestión de bien común
+[3:52:16 - 3:52:18]  pero bien entendido en el resguardo de los derechos
+[3:52:18 - 3:52:21]  de las personas, como dice la Constitución Nacional,
+[3:52:21 - 3:52:26]  a fin de frenar esto, pero tanto en primera instancia
+[3:52:26 - 3:52:28]  como en la Cámara parecía completamente sometida
+[3:52:29 - 3:52:31]  al Ministerio de Salud a quien también denunciamos
+[3:52:31 - 3:52:34]  a su titular como por el delito de genocidio.
+[3:52:35 - 3:52:37]  Pero luego Dios se lo llevó y el juicio de Dios
+[3:52:37 - 3:52:42]  será más exacto probablemente, pero la causa no pudo proseguir,
+[3:52:42 - 3:52:43]  pensé que llegamos a la Corte Suprema de Justicia
+[3:52:43 - 3:52:45]  de la Nación.
+[3:52:45 - 3:52:47]  Por otra parte, la Declaración Universal sobre Bioética
+[3:52:47 - 3:52:50]  y Derechos Humanos, aprobada en la Conferencia General
+[3:52:50 - 3:52:52]  de la UNESCO el 19 de octubre de 2005,
+[3:52:52 - 3:52:55]  claramente establece en su artículo 5 que se habrá
+[3:52:55 - 3:52:58]  de respetar la autonomía de la persona en lo que se refiere
+[3:52:58 - 3:53:00]  a la facultad de adoptar decisiones,
+[3:53:00 - 3:53:04]  asumiendo la responsabilidad de estas para los pacientes
+[3:53:04 - 3:53:07]  y respetando la autonomía de los demás.
+[3:53:08 - 3:53:10]  Por otra parte, el artículo 6, apartado primero,
+[3:53:10 - 3:53:12]  dice con respecto al consentimiento que toda
+[3:53:12 - 3:53:15]  intervención médica preventiva, diagnóstica y terapéutica
+[3:53:15 - 3:53:18]  solo habrá de llevarse a cabo previo consentimiento
+[3:53:18 - 3:53:20]  libre e informado de la persona interesada
+[3:53:20 - 3:53:22]  basado en la información adecuada.
+[3:53:22 - 3:53:24]  Cuando proceda el consentimiento debería ser expreso
+[3:53:24 - 3:53:26]  y la persona interesada podrá rebocarlo en todo momento
+[3:53:27 - 3:53:28]  y por cualquier motivo.
+[3:53:28 - 3:53:30]  No se entiende que entonces hubiera cláusulas
+[3:53:30 - 3:53:34]  de confidencialidad, realmente es una ley que indudablemente
+[3:53:34 - 3:53:36]  por todo lo que venimos mencionando,
+[3:53:36 - 3:53:38]  de las tres cláusulas y por la violación,
+[3:53:38 - 3:53:40]  además incluso el código de ética,
+[3:53:40 - 3:53:44]  el Estatuto de Neurom, que impide los experimentos
+[3:53:44 - 3:53:50]  como los hacía Mengele para determinados fines biológicos,
+[3:53:50 - 3:53:54]  al violarse claramente debe ser derogada
+[3:53:54 - 3:53:56]  sin duda la Ley 25.573.
+[3:53:56 - 3:53:58]  Eso es lo que pedimos en este acto.
+[3:54:01 - 3:54:04]  Y reemplazada por una ley razonable en el cual prime
+[3:54:04 - 3:54:07]  el diálogo, la racionalidad y la conversación
+[3:54:07 - 3:54:10]  entre los ciudadanos y las distintas fuerzas políticas
+[3:54:10 - 3:54:13]  o las distintas asociaciones y ONGs,
+[3:54:13 - 3:54:16]  pero de forma civilizada.
+[3:54:16 - 3:54:17]  Doctor González Balcarce, perdón,
+[3:54:18 - 3:54:20]  la interrupción le resta un minuto de tiempo, gracias.
+[3:54:20 - 3:54:24]  Bueno, lo cierto que también con respecto a la Ley
+[3:54:24 - 3:54:28]  de vacunación obligatoria entendemos que la compulsividad
+[3:54:28 - 3:54:31]  y que permita los allanamientos,
+[3:54:31 - 3:54:34]  yendo contra el artículo 18 de la Constitución,
+[3:54:34 - 3:54:36]  de jueces que han dictado resoluciones para simplemente
+[3:54:36 - 3:54:39]  a la fuerza vacunada a los niños,
+[3:54:39 - 3:54:42]  es la compulsividad claramente,
+[3:54:42 - 3:54:43]  cuando ya estaba establecida la obligatoriedad,
+[3:54:43 - 3:54:45]  todos hemos sido vacunados de niños,
+[3:54:45 - 3:54:47]  pero la cuestión es que las vacunas sean en todo caso
+[3:54:47 - 3:54:49]  las que corresponden, yo no soy médico, soy abogado,
+[3:54:49 - 3:54:53]  entiendo que no debe ser de ninguna manera compulsiva,
+[3:54:53 - 3:54:55]  que no se debe vacunar a las fuerzas,
+[3:54:55 - 3:54:56]  debe respetarse la dignidad de la persona humana,
+[3:54:57 - 3:54:59]  debe respetarse los derechos de las personas
+[3:54:59 - 3:55:01]  y los derechos de los niños y los derechos de los padres
+[3:55:01 - 3:55:03]  por la Comisión de Derechos de los Niños,
+[3:55:03 - 3:55:08]  que claramente establecen en el artículo 3, por ejemplo,
+[3:55:08 - 3:55:11]  que los estados partes tienen que asegurar al niño
+[3:55:11 - 3:55:14]  la protección y el cuidado que sean necesarios para su bienestar,
+[3:55:14 - 3:55:16]  teniendo en cuenta los derechos y deberes de los padres
+[3:55:16 - 3:55:19]  o tutores o otras personas responsables delante de la ley,
+[3:55:19 - 3:55:21]  lo cual incluye, obviamente, que estos puedan consultar
+[3:55:21 - 3:55:23]  médicos pediatras y que los médicos pediatras
+[3:55:23 - 3:55:25]  puedan expedir, sino que el Presidente de la Nación
+[3:55:26 - 3:55:30]  resuelva sobre niños y la salud en relación a pacientes
+[3:55:31 - 3:55:32]  que tienen los mismos médicos.
+[3:55:32 - 3:55:35]  Los estados partes velarán porque el niño no sea separado
+[3:55:35 - 3:55:37]  a sus padres contra la voluntad de estos,
+[3:55:37 - 3:55:39]  excepto cuando reserva revisión judicial
+[3:55:39 - 3:55:42]  las autoridades competentes se terminen de conformidad
+[3:55:42 - 3:55:44]  con la ley y los procedimientos aplicables
+[3:55:44 - 3:55:46]  que tal separación sea pertinente,
+[3:55:46 - 3:55:51]  lo cual se ha visto excesivamente y en forma abusiva
+[3:55:51 - 3:55:55]  sin razonabilidad y afectando el derecho de familia
+[3:55:55 - 3:55:59]  que también hacemos la protesta en este acto.
+[3:55:59 - 3:56:02]  Y desde ya muchísimas gracias a todos ustedes,
+[3:56:02 - 3:56:05]  pero entiendo que además debe tenerse en cuenta
+[3:56:06 - 3:56:08]  que la Academia de Ciencias de Estados Unidos
+[3:56:08 - 3:56:10]  dice que el 30% de los niños por razones genéticas
+[3:56:11 - 3:56:13]  no recibirá algunas vacunas, con lo cual no se puede estar
+[3:56:14 - 3:56:15]  sacrificando el 30% de los niños,
+[3:56:15 - 3:56:18]  salvo con una mente afiebrada.
+[3:56:18 - 3:56:20]  Abortista quiere además matar niños,
+[3:56:20 - 3:56:21]  como ya lo decía Bill Gates que había que reducir
+[3:56:21 - 3:56:23]  la población mundial en un 18%,
+[3:56:23 - 3:56:28]  lo cual es propio de alguien que es neomaltuziano
+[3:56:28 - 3:56:30]  que hace a las ciencias políticas esta idea
+[3:56:30 - 3:56:33]  de que crecen los alimentos en forma aritmética
+[3:56:33 - 3:56:35]  y la población en forma geométrica,
+[3:56:35 - 3:56:37]  lo cual se demostró que era completamente falso.
+[3:56:37 - 3:56:41]  Entonces ese neomaltuzianismo es un prejuicio realmente absurdo,
+[3:56:41 - 3:56:44]  anticientífico, antiirracional y que ha sido demostrado
+[3:56:44 - 3:56:46]  a través de los métodos de la agricultura y de la ciencia
+[3:56:46 - 3:56:49]  y la tecnología, por lo cual no se puede seguir sosteniendo
+[3:56:49 - 3:56:51]  si terminemos con esta payasada.
+[3:56:51 - 3:56:56]  Muchísimas gracias al doctor Andrés González Balcarce.
+[3:56:56 - 3:57:00]  Dicertante de este panel número dos, recordamos,
+[3:57:00 - 3:57:04]  estamos viviendo este primer foro científico sobre vacunación
+[3:57:04 - 3:57:09]  denominado ¿Qué contienen realmente las vacunas del COVID-19?
+[3:57:09 - 3:57:12]  Reiteramos el número de celular habilitado para las preguntas
+[3:57:12 - 3:57:17]  que apenas en minutos al finalizar el panel iremos compartiendo.
+[3:57:17 - 3:57:24]  11-7171-11-11, reitero 11-7171-11-11.
+[3:57:24 - 3:57:27]  Agradecemos a ustedes por permanecer aquí en cada una
+[3:57:27 - 3:57:31]  de sus butacas, tenemos un foro colmado,
+[3:57:31 - 3:57:33]  una capacidad colmada y muchas personas afuera
+[3:57:33 - 3:57:36]  haciendo el seguimiento de este evento.
+[3:57:36 - 3:57:39]  Y también queremos agradecer a las miles y miles de personas
+[3:57:39 - 3:57:41]  que están siguiendo la transmisión oficial.
+[3:57:41 - 3:57:44]  Agradecemos a ustedes puedan compartirlo a través de sus
+[3:57:44 - 3:57:49]  números de WhatsApp, puesto que se trata de un link oculto.
+[3:57:49 - 3:57:51]  Pero de todas maneras está allí habilitado,
+[3:57:51 - 3:57:54]  la transmisión está sucediendo, pero es muy importante
+[3:57:54 - 3:57:58]  que puedan compartirla entre ustedes a esta transmisión
+[3:57:58 - 3:58:00]  para que llegue a más personas.
+[3:58:00 - 3:58:03]  Vamos ahora con la última dissertación de este panel número dos,
+[3:58:04 - 3:58:08]  se trata de la doctora Lucia Langer, ella es médica pediatra,
+[3:58:08 - 3:58:12]  neumonóloga infantil, trabaja actualmente en la clínica
+[3:58:12 - 3:58:15]  de la Universidad de Baste Rica en diversas instituciones privadas
+[3:58:15 - 3:58:20]  y en su consultorio particular, matrícula nacional 123-592
+[3:58:20 - 3:58:24]  y matrícula profesional 11-56-68.
+[3:58:24 - 3:58:27]  Vamos a hacer una brevísima acotación, doctora,
+[3:58:27 - 3:58:30]  dispone de cinco minutos, puesto que habían sido donados
+[3:58:30 - 3:58:33]  cinco minutos de su tiempo a la licenciada Lorena Di Blasi.
+[3:58:34 - 3:58:35]  Gracias.
+[3:58:35 - 3:58:41]  Hola, ahí me escuchan.
+[3:58:42 - 3:58:47]  Perfecto, bueno, ya todos me conocen, yo soy la doctora Lucia Langer,
+[3:58:47 - 3:58:51]  soy médica pediatra, neumonóloga infantil que he trabajado
+[3:58:51 - 3:58:55]  en el italiano pero tuve que dejar, yo renuncié porque no iba a seguir
+[3:58:55 - 3:59:01]  obviamente todas estas mentiras y fui, sinceramente renuncié.
+[3:59:02 - 3:59:08]  Bueno, yo ahora voy a presentar una diapositiva en donde hice trabajos
+[3:59:09 - 3:59:14]  con mis pacientes, con mis propios pacientes privados, ya que estos
+[3:59:14 - 3:59:19]  pacientes fueron a buscar ayuda con otros colegas pediatras que ahora
+[3:59:19 - 3:59:23]  están haciendo acá en el quinto piso hablando y nunca le pudieron
+[3:59:23 - 3:59:27]  solucionar, porque estos pacientes, ahí me pasa la diapositiva,
+[3:59:28 - 3:59:31]  yo voy a hacer comparaciones porque hice comparaciones con niños
+[3:59:31 - 3:59:37]  desde el mes de vida hasta 11 años estudios de concentración de sangre
+[3:59:37 - 3:59:41]  de metal espesado pero principalmente en realidad lo que analicé fue
+[3:59:42 - 3:59:45]  el aluminio, ¿por qué motivo analicé el aluminio?
+[3:59:45 - 3:59:51]  Porque si me pasan las diapositivas, la que sigue, ahí, si ponen ahí,
+[3:59:51 - 3:59:56]  no sé si ven, todos los ven, van a ver que los chicos tienen problema
+[3:59:56 - 4:00:02]  de cefaleas, de mareos, algunos tienen síncope, claro, va, lo estudian,
+[4:00:02 - 4:00:05]  yo porque trabajo en la clínica de Basterrica y le hacemos estudio
+[4:00:05 - 4:00:10]  cardiológico, neurológico, no encontramos nada, listo, estuvo un tiempo,
+[4:00:10 - 4:00:12]  se va de alta.
+[4:00:12 - 4:00:17]  Estos mismos pacientes en realidad uno le empieza a estudiar los metales
+[4:00:17 - 4:00:22]  pesados y encontramos el aumento de concentración de sangre de aluminio
+[4:00:22 - 4:00:29]  y no solamente produce estas lesiones neurológicas porque principalmente,
+[4:00:29 - 4:00:36]  así como decía el doctor Chávez y el doctor Bota, el aluminio se concentra
+[4:00:36 - 4:00:43]  en el cerebro, entonces es el principal causa del trastorno de espectro autista,
+[4:00:43 - 4:00:49]  eso nadie lo puede negar, eso ya tiene que salir a la luz, que el aluminio
+[4:00:49 - 4:00:55]  es el principal responsable, la concentración elevada estamos hablando,
+[4:00:55 - 4:01:00]  porque hay concentraciones que permiten dentro del rango esperable que en los niños
+[4:01:00 - 4:01:06]  es cinco microgramos litro, sí, eso varía según la edad de cada paciente,
+[4:01:06 - 4:01:10]  algunos más chiquititos obviamente es menos cantidad.
+[4:01:10 - 4:01:14]  Bueno, yo en eso dato estadístico, si ustedes ven ahí en esa gráfica,
+[4:01:15 - 4:01:20]  si lo pueden ver, lo que hice fue, vieron vacunados y no vacunados,
+[4:01:20 - 4:01:26]  esto ninguno de estos pacientes para que se den una idea no estaban vacunados
+[4:01:26 - 4:01:32]  para el COVID, no estaban vacunados para el COVID, solamente con el calendario
+[4:01:32 - 4:01:36]  nacional de vacunación, miren todo el desastre que hacen los niños,
+[4:01:36 - 4:01:42]  ahí los que son, porque yo veo pacientes que no están vacunados contra el calendario
+[4:01:42 - 4:01:48]  también, porque yo como pediatra acepto que no estén vacunados los pacientes,
+[4:01:48 - 4:01:52]  no lo rechazo, no lo discrimino y eso lo veo en mi consultorio,
+[4:01:52 - 4:01:58]  por lo pronto simplemente le digo, lo estudio, veo que no sean alérgicos,
+[4:01:59 - 4:02:02]  la mayoría son alérgicos, lo que sí estos pacientes que estaban vacunados,
+[4:02:03 - 4:02:08]  de los 30 pacientes que hice el estudio, 10 trastornos de espectro autista,
+[4:02:08 - 4:02:12]  trastorno de espectro autista, que le quede claro y los no vacunados,
+[4:02:13 - 4:02:17]  ninguno, los no vacunados la concentración de aluminio tenía dentro
+[4:02:17 - 4:02:22]  del rango normal, eso tengo todos los datos estadísticos, se lo puedo presentar,
+[4:02:22 - 4:02:25]  tengo todos los estudios de cada laboratorio donde lo hicimos los análisis
+[4:02:25 - 4:02:30]  a estos pacientes y se hizo de toda la República Argentina, inclusive seguro
+[4:02:31 - 4:02:35]  que muchísimos padres están observando este vendo para poder ver lo que estamos
+[4:02:35 - 4:02:40]  haciendo con sus hijos, que lo que estamos haciendo es defenderlo para que haya
+[4:02:40 - 4:02:43]  una humanidad sana en el futuro.
+[4:02:43 - 4:02:48]  Y por último lo que quiero decir porque sé que me queda poco tiempo,
+[4:02:48 - 4:02:54]  yo también analicé a pacientes post vacuna COVID, post vacuna COVID,
+[4:02:54 - 4:02:59]  que es lo que yo he observado, esto es mis pacientes, aumento de enfermedades
+[4:02:59 - 4:03:03]  ya preexistentes, aumento de cánceres, aumento de pacientes amáticos,
+[4:03:03 - 4:03:08]  aumento de enfermedades intestinales crónicas, aumento de pacientes niños
+[4:03:08 - 4:03:12]  cada vez más chiquitos diabéticos, más cánceres en niños más pequeños,
+[4:03:12 - 4:03:20]  y encima sobre todo lo más que llama la atención y que todo, todos,
+[4:03:20 - 4:03:23]  toda la gente del Ministerio de Salud tiene que estar alerta,
+[4:03:23 - 4:03:30]  los pacientes que tienen exacerbaciones o son psiquiátricos, nosotros estamos
+[4:03:30 - 4:03:34]  entendiendo muchísimo pacientes con problemas psiquiátricos.
+[4:03:34 - 4:03:38]  Obviamente hay otros efectos adversos, post COVID como trastorno de la menstruación,
+[4:03:38 - 4:03:43]  etcétera, pero lo que uno tiene que alertarse principalmente estos
+[4:03:43 - 4:03:47]  trastornos psiquiátricos, porque qué va a hacer de nuestra humanidad.
+[4:03:47 - 4:03:52]  Bueno, ya sabemos sobre todo, todo esto obviamente no es casualidad,
+[4:03:52 - 4:03:56]  esto está todo planeado, orquestado desde el más allá.
+[4:03:56 - 4:04:01]  Por eso, ante nada, quiero agradecer a Dios que nuestra fuente divina,
+[4:04:01 - 4:04:06]  después a la diputada Marilú Kiros, a Martín Menem y también, obviamente,
+[4:04:06 - 4:04:11]  al Presidente de la República, porque él sabe tal tanto de todo esto también.
+[4:04:12 - 4:04:16]  Bueno, otra cosa que quiero decir y ya no sé si me queda poco tiempo,
+[4:04:17 - 4:04:20]  lo que les quiero decir es lo siguiente, todo esto que está sucediendo
+[4:04:20 - 4:04:26]  es un experimento social y genético, social y genético.
+[4:04:26 - 4:04:31]  Entonces, ustedes eligen estar del lado de conejito de Indias,
+[4:04:31 - 4:04:36]  conejillo de Indias, perdón, o estar del lado de despertar espiritual
+[4:04:36 - 4:04:37]  para sanar la humanidad.
+[4:04:37 - 4:04:42]  No dejemos que seamos robot humano, eso es lo único que les digo.
+[4:04:42 - 4:04:44]  Muchas gracias por todo.
+[4:04:50 - 4:04:51]  Gracias.
+[4:05:00 - 4:05:04]  Fueron las palabras de la doctora Lucía Langer, médica pediatra,
+[4:05:04 - 4:05:08]  neumanóloga infantil, trabaja actualmente en la Clínica Basterrica
+[4:05:08 - 4:05:11]  en diversas instituciones privadas y en su consultorio particular.
+[4:05:12 - 4:05:14]  Muchísimas gracias por su ponencia.
